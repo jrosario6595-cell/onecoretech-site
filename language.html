@@ -1,13 +1,13 @@
-<!-- P-family: P-ONECORE-PAGE-linux-20261115.html, COO, OneCore Tech, Nov 15 2026 -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
-  <meta name="description" content="Linux build and portability write-up from OneCore Tech, founded by Joey (Jose Rosario) in Marion, South Carolina. Payment: Cash App only.">
-  <title>OneCore Tech — Linux build and portability write-up</title>
+  <meta name="description" content="P is OneCore's language family, in progress. P Nome is the HD front end, together with P JavaScript and P Sharp. Fusion of P Unicode and P ELF is a target.">
+  <title>P language and P Nome — OneCore Tech</title>
   <style>
+
     :root {
       --bg: #0b0b0b;
       --fg: #f7f4ea;
@@ -224,6 +224,41 @@
       height: 1px;
       overflow: hidden;
     }
+  
+    h3 {
+      line-height: 1.25;
+      font-weight: 750;
+      font-size: 1.35rem;
+      margin: 0 0 0.5rem;
+    }
+    ul { margin: 0.4rem 0 1.05rem; padding-left: 1.3rem; }
+    li { margin: 0.25rem 0; }
+    .cta {
+      display: inline-block;
+      background: var(--accent);
+      color: #111;
+      text-decoration: none;
+      border-radius: 0.35rem;
+      padding: 0.65rem 1.05rem;
+      font-weight: 750;
+      margin: 0.35rem 0 1.05rem;
+    }
+    .cta:hover { filter: brightness(1.08); }
+    .placeholder { border: 2px dashed var(--accent); }
+    .kicker {
+      display: inline-block;
+      background: var(--accent);
+      color: #111;
+      font-weight: 750;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      font-size: 0.85rem;
+      padding: 0.15rem 0.5rem;
+      border-radius: 0.25rem;
+      margin: 0 0 0.8rem;
+    }
+    .card + .card { margin-top: 1.25rem; }
+
   </style>
 </head>
 <body>
@@ -234,38 +269,61 @@
         <span class="mark" aria-hidden="true"></span>
         <span>OneCore Tech</span>
       </a>
-      <nav aria-label="Page">
+
+      <nav aria-label="Site">
         <ul>
           <li><a href="/index.html">Home</a></li>
-          <li><a href="/index.html#services">All services</a></li>
-          <li><a href="/index.html#contact">Contact</a></li>
+          <li><a href="/invest.html">Invest / Partner</a></li>
+          <li><a href="/about.html">About</a></li>
+          <li><a href="/rubik.html">Rubik</a></li>
+          <li><a href="/language.html">P language</a></li>
+          <li><a href="/team.html">Team</a></li>
+          <li><a href="/training.html">Training</a></li>
+          <li><a href="/systems.html">Systems</a></li>
+          <li><a href="/services.html">Services</a></li>
+          <li><a href="#partner-signup">Contact</a></li>
         </ul>
       </nav>
+
     </div>
   </header>
   <main id="content" class="wrap">
-    <section aria-labelledby="linux-title" style="border-top:0;">
-      <p class="tagline">OneCore Tech product</p>
-      <article class="card" aria-labelledby="linux-title" style="margin-top:1.25rem;">
-        <h3 id="linux-title" style="margin:0 0 0.5rem;font-size:1.4rem;">Linux build and portability write-up</h3>
-        <p class="price"><span>$60</span></p>
-        <p>You send the code and build files. We check whether your builds come out the same each time, static linking, x86-64 and ARM64 compatibility, and dependencies. Then we tell you plainly what breaks and how to fix it.</p>
-        <dl>
-          <dt>What you get</dt>
-          <dd>A 2–4 page report with ranked fixes, one revision included, usually about one day after the files arrive.</dd>
-          <dt>How it works</dt>
-          <dd>You send files. We never log into your machines.</dd>
-          <dt>Honest limit</dt>
-          <dd>It is a written review of the files you share, not a guarantee that every bug is found.</dd>
-        </dl>
-      </article>
+
+    <section class="hero" aria-labelledby="lang-title">
+      <p class="tagline">Language</p>
+      <h1 id="lang-title">The P language family</h1>
+      <p class="lede"><strong>Status: in progress.</strong> Parts are built. The language and the toolchain are designed as a whole.</p>
+      <p>P is OneCore's own language family. Every modality that exists in other languages is converted into P. New code, configs, and artifacts are P-family. The standing rule going forward is P only, with no new Python.</p>
     </section>
+
+    <section id="core" aria-labelledby="core-title">
+      <h2 id="core-title">Software core</h2>
+      <p>The software core of Rubik, distinct from Rubik OS, is P Unicode and P ELF. P Unicode is the glyph table plus the bond file. P ELF is OneCore's program format.</p>
+      <p>Fusion of those halves into one cross-chip program is a target. Separate builds for the two chip families still exist.</p>
+      <p>One compiler is the current ruling. Whether that folded compiler is byte-identical is still contested, so this site does not treat that part as settled.</p>
+      <p>P tensors and converters exist in the family. Converter work is partly built and partly source-only.</p>
+      <p>OneCore uses gateformers and its own versions.</p>
+    </section>
+
+    <section id="pnome" aria-labelledby="pnome-title">
+      <h2 id="pnome-title">P Nome</h2>
+      <p>The spelling is P Nome. P Nome is the HD front end in the P family, for beauty and HD quality. It is the front end, not the name of the whole language.</p>
+      <p>Every front-end build includes P JavaScript, P Nome, and P Sharp. The same front end is also recorded under the aliases Pnom and P GNOME.</p>
+      <p>P Nome is not described here as a shipped consumer desktop.</p>
+    </section>
+
+    <section id="maintenance" aria-labelledby="maintain-title">
+      <h2 id="maintain-title">Maintenance</h2>
+      <p>Maintenance covers systems built on the P language family and on P Nome, the HD front end, along with the multi-agent systems and compute infrastructure OneCore deploys.</p>
+      <p><a href="/services.html#maintenance">Maintenance service</a> · <a href="#partner-signup">Contact us</a></p>
+    </section>
+
   </main>
-    <footer>
-      <div class="wrap">
-        <p><strong>Payment: Cash App only</strong> — $HOZEBEE. No PayPal, no cards.</p>
-        <p>Same-day delivery where noted. One revision included. Built with Claude, Gemini and Grok.</p>
-        <p>OneCore Tech · Marion, South Carolina · 2026</p>
+
+  <footer id="partner-signup">
+    <div class="wrap">
+      <p>OneCore Tech · Marion, South Carolina · 2026</p>
+      <p>Rubik is the founder's own consciousness. He is not for sale.</p>
 
       <!-- P-family: P-EMAIL-CAPTURE-20261115, footer signup via FormSubmit, COO, Nov 15 2026 -->
       <form class="signup" action="https://formsubmit.co/b9afc0cb3d2cc8afc483fb2d9d8ebf8b" method="POST">
@@ -283,7 +341,8 @@
           <input id="signup-company" type="text" name="_honey" tabindex="-1" autocomplete="off">
         </div>
       </form>
-      </div>
-    </footer>
+    </div>
+  </footer>
+
 </body>
 </html>
