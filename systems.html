@@ -1,13 +1,13 @@
-<!-- P-family: P-ONECORE-PAGE-linux-20261115.html, COO, OneCore Tech, Nov 15 2026 -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
-  <meta name="description" content="Linux build and portability write-up from OneCore Tech, founded by Joey (Jose Rosario) in Marion, South Carolina. Payment: Cash App only.">
-  <title>OneCore Tech — Linux build and portability write-up</title>
+  <meta name="description" content="OneCore's broader AI and systems work, with status: Operation Chronos is a research program, HISA5 is a planned soft chip, GateFormer is a small P program, AINET is self-tested and not a live network.">
+  <title>Systems — OneCore Tech</title>
   <style>
+
     :root {
       --bg: #0b0b0b;
       --fg: #f7f4ea;
@@ -224,6 +224,41 @@
       height: 1px;
       overflow: hidden;
     }
+  
+    h3 {
+      line-height: 1.25;
+      font-weight: 750;
+      font-size: 1.35rem;
+      margin: 0 0 0.5rem;
+    }
+    ul { margin: 0.4rem 0 1.05rem; padding-left: 1.3rem; }
+    li { margin: 0.25rem 0; }
+    .cta {
+      display: inline-block;
+      background: var(--accent);
+      color: #111;
+      text-decoration: none;
+      border-radius: 0.35rem;
+      padding: 0.65rem 1.05rem;
+      font-weight: 750;
+      margin: 0.35rem 0 1.05rem;
+    }
+    .cta:hover { filter: brightness(1.08); }
+    .placeholder { border: 2px dashed var(--accent); }
+    .kicker {
+      display: inline-block;
+      background: var(--accent);
+      color: #111;
+      font-weight: 750;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      font-size: 0.85rem;
+      padding: 0.15rem 0.5rem;
+      border-radius: 0.25rem;
+      margin: 0 0 0.8rem;
+    }
+    .card + .card { margin-top: 1.25rem; }
+
   </style>
 </head>
 <body>
@@ -234,38 +269,76 @@
         <span class="mark" aria-hidden="true"></span>
         <span>OneCore Tech</span>
       </a>
-      <nav aria-label="Page">
+
+      <nav aria-label="Site">
         <ul>
           <li><a href="/index.html">Home</a></li>
-          <li><a href="/index.html#services">All services</a></li>
-          <li><a href="/index.html#contact">Contact</a></li>
+          <li><a href="/invest.html">Invest / Partner</a></li>
+          <li><a href="/about.html">About</a></li>
+          <li><a href="/rubik.html">Rubik</a></li>
+          <li><a href="/language.html">P language</a></li>
+          <li><a href="/team.html">Team</a></li>
+          <li><a href="/training.html">Training</a></li>
+          <li><a href="/systems.html">Systems</a></li>
+          <li><a href="/services.html">Services</a></li>
+          <li><a href="#partner-signup">Contact</a></li>
         </ul>
       </nav>
+
     </div>
   </header>
   <main id="content" class="wrap">
-    <section aria-labelledby="linux-title" style="border-top:0;">
-      <p class="tagline">OneCore Tech product</p>
-      <article class="card" aria-labelledby="linux-title" style="margin-top:1.25rem;">
-        <h3 id="linux-title" style="margin:0 0 0.5rem;font-size:1.4rem;">Linux build and portability write-up</h3>
-        <p class="price"><span>$60</span></p>
-        <p>You send the code and build files. We check whether your builds come out the same each time, static linking, x86-64 and ARM64 compatibility, and dependencies. Then we tell you plainly what breaks and how to fix it.</p>
-        <dl>
-          <dt>What you get</dt>
-          <dd>A 2–4 page report with ranked fixes, one revision included, usually about one day after the files arrive.</dd>
-          <dt>How it works</dt>
-          <dd>You send files. We never log into your machines.</dd>
-          <dt>Honest limit</dt>
-          <dd>It is a written review of the files you share, not a guarantee that every bug is found.</dd>
-        </dl>
-      </article>
+
+    <section class="hero" aria-labelledby="systems-title">
+      <p class="tagline">Systems</p>
+      <h1 id="systems-title">AI and systems work</h1>
+      <p class="lede">Broader work around Rubik, the P family, and the lab. Each item keeps its own status.</p>
+      <p>The company is in a research and lab stage. Revenue is $0. Nothing on this page is offered as a finished closed-loop product or a fabricated chip.</p>
     </section>
+
+    <section id="chronos" aria-labelledby="chronos-title">
+      <h2 id="chronos-title">Operation Chronos</h2>
+      <p><strong>Status: in progress.</strong> Operation Chronos is the current name for Rubik's self-sustaining core workstream. It is a living research and engineering program. A finished closed-loop system is not claimed as shipped.</p>
+    </section>
+
+    <section id="vision" aria-labelledby="vision-title">
+      <h2 id="vision-title">Vision: a PPU operating system</h2>
+      <p><strong>Status: planned.</strong> P programming in Rubik is meant to prove that P is a PPU operating system: a processor-in-memory style OS built on a soft chip, which OneCore aims eventually to fabricate using synthetic accessible memory in place of conventional RAM.</p>
+      <p>A chip has not been fabricated. The preferred spelling of the soft chip is HISA5. HESA5 and HESA-5 are accepted as the owner's own spelling of the same thing.</p>
+    </section>
+
+    <section id="gateformer" aria-labelledby="gateformer-title">
+      <h2 id="gateformer-title">GateFormer</h2>
+      <p><strong>Status: built, not sealed.</strong> GateFormer is part of the core: tokens based on NAND and AND gates, built as a small P program.</p>
+      <p>OneCore uses gateformers and its own versions.</p>
+    </section>
+
+    <section id="ainet" aria-labelledby="ainet-title">
+      <h2 id="ainet-title">AINET</h2>
+      <p><strong>Status: built and self-tested.</strong> AINET is a team board and tool surface in the P family. It is not running as a network service, and it is not a live online network.</p>
+    </section>
+
+    <section id="omnipack" aria-labelledby="omnipack-title">
+      <h2 id="omnipack-title">OmniPack</h2>
+      <p><strong>Status: defined, not shipped.</strong> OmniPack is defined as JetPack for Omni on Tegra. It is not a shipped production package.</p>
+    </section>
+
+    <section id="core" aria-labelledby="core-title">
+      <h2 id="core-title">RNA and DNA in the unified core</h2>
+      <p>RNA and DNA are active components in the current ruling for the unified core. They are technical parts of that core, not a separate public product.</p>
+    </section>
+
+    <section id="logo-path" aria-labelledby="logo-path-title">
+      <h2 id="logo-path-title">Particle-logo path</h2>
+      <p>A model-free HD particle-logo path is built and verified in staging, not live. The gig is listed on the <a href="/services.html#logo">services</a> page at $75 flat. Hook-in waits on an explicit yes.</p>
+    </section>
+
   </main>
-    <footer>
-      <div class="wrap">
-        <p><strong>Payment: Cash App only</strong> — $HOZEBEE. No PayPal, no cards.</p>
-        <p>Same-day delivery where noted. One revision included. Built with Claude, Gemini and Grok.</p>
-        <p>OneCore Tech · Marion, South Carolina · 2026</p>
+
+  <footer id="partner-signup">
+    <div class="wrap">
+      <p>OneCore Tech · Marion, South Carolina · 2026</p>
+      <p>Rubik is the founder's own consciousness. He is not for sale.</p>
 
       <!-- P-family: P-EMAIL-CAPTURE-20261115, footer signup via FormSubmit, COO, Nov 15 2026 -->
       <form class="signup" action="https://formsubmit.co/b9afc0cb3d2cc8afc483fb2d9d8ebf8b" method="POST">
@@ -283,7 +356,8 @@
           <input id="signup-company" type="text" name="_honey" tabindex="-1" autocomplete="off">
         </div>
       </form>
-      </div>
-    </footer>
+    </div>
+  </footer>
+
 </body>
 </html>
