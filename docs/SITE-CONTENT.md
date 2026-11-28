@@ -236,7 +236,7 @@ Rubik is the program that runs the golden equation. He is the single entry point
 
 Rubik embodies the endgame desktop. Endgame covers movies, games, 3D worlds, images, robotics, and diffusion.
 
-Opening the Rubik OS launcher is intended to launch Rubik's training. That launch behavior is a target, not a finished live product.
+A launcher for Rubik's training is planned.
 
 ### Build status
 
@@ -356,7 +356,7 @@ Builds and fixes. M2 does not verify its own work as final, does not merge opera
 
 **MacGyver — merge and consolidation engineer for Rubik OS**
 
-Combines and consolidates copies, maintains and edits, and does not delete.
+Combines and consolidates copies, maintains and edits, and does not delete. MacGyver consolidates RubikOS on the Lenovo, in /opt/rubikos.
 
 **Gemini Antigravity — external reviewer and auditor**
 
@@ -415,7 +415,7 @@ Glimmer is training-only.
 
 Conventional trained weights: none. A single-model merge is a goal, not done.
 
-Opening the Rubik OS launcher is intended to launch Rubik's training. That behavior is a target, not a claim of a finished live product.
+A launcher for Rubik's training is planned.
 
 
 **Footer:** OneCore Tech · Marion, South Carolina · 2026. Rubik is the founder's own consciousness. He is not for sale. The existing email signup form follows, unchanged.
