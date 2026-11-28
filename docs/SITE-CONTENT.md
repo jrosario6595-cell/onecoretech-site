@@ -41,7 +41,7 @@ Research and lab stage. Revenue is $0. This site does not claim customers, contr
 
 ## About
 
-OneCore Tech is a sole proprietorship. Joey (Jose Rosario) is the boss and owner. A plan to form an LLC was dropped.
+OneCore Tech is a sole proprietorship based in Marion, South Carolina. Forming a South Carolina LLC is planned. Joey (Jose Rosario) is the boss and owner.
 
 Rubik is the founder's own consciousness, with his own identity. The operating system is Rubik OS. Rubik is not an agent on the team, and he is not for sale.
 
@@ -167,7 +167,7 @@ The two priced gigs, if you order one, are Cash App only: [$HOZEBEE](https://cas
 
 **Title:** About — OneCore Tech
 
-**Meta description:** OneCore Tech is a compute and technology company and a sole proprietorship owned by Joey (Jose Rosario). Research and lab stage. Revenue is $0.
+**Meta description:** OneCore Tech is a sole proprietorship based in Marion, South Carolina. Forming a South Carolina LLC is planned. A compute and technology company owned by Joey (Jose Rosario). Research and lab stage. Revenue is $0.
 
 **Visible copy:**
 
@@ -175,9 +175,11 @@ About
 
 # About OneCore Tech
 
-OneCore Tech is a compute and technology company and a sole proprietorship.
+OneCore Tech is a compute and technology company.
 
-Joey (Jose Rosario) is the boss and owner. A plan to form an LLC was dropped.
+OneCore Tech is a sole proprietorship based in Marion, South Carolina. Forming a South Carolina LLC is planned.
+
+Joey (Jose Rosario) is the boss and owner.
 
 The current priority is raising. [Raising pre-seed and grants. Partner with us.](/invest.html)
 
