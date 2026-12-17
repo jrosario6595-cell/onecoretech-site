@@ -1,364 +1,363 @@
-<!-- P-family: P-ONECORE-LANDING-20261114.html, COO, OneCore Tech, Nov 14 2026 -->
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark" data-text-scale="normal">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="dark">
-  <meta name="description" content="OneCore Tech, Joey (Jose Rosario)'s compute company in Marion, South Carolina. Rubik is the operating system and intelligent operating fabric, designed and partly built. AI Audit + Token-Efficiency Checklist $50, Particle Logo $75, Linux Write-Up $60.">
-  <title>OneCore Tech — Rubik</title>
-  <style>
-    :root {
-      --bg: #0b0b0b;
-      --fg: #f7f4ea;
-      --muted: #ddd8c8;
-      --accent: #f2d07a;
-      --link: #ffe9a0;
-      --line: #3d3b34;
-      --card: #161614;
-      --focus: #ffffff;
-    }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-    }
-    body {
-      margin: 0;
-      background: var(--bg);
-      color: var(--fg);
-      font-family: system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-      font-size: 1.25rem;
-      line-height: 1.7;
-      font-weight: 400;
-    }
-    a {
-      color: var(--link);
-      text-decoration-thickness: 0.12em;
-      text-underline-offset: 0.18em;
-    }
-    a:hover { text-decoration-thickness: 0.18em; }
-    a:focus-visible, button:focus-visible {
-      outline: 3px solid var(--focus);
-      outline-offset: 3px;
-    }
-    .skip {
-      position: absolute;
-      left: 0.75rem;
-      top: -4rem;
-      background: var(--accent);
-      color: #111;
-      font-weight: 700;
-      padding: 0.6rem 1rem;
-      z-index: 10;
-    }
-    .skip:focus { top: 0.75rem; }
-    .wrap {
-      width: min(46rem, calc(100% - 2.5rem));
-      margin: 0 auto;
-    }
-    header {
-      border-bottom: 1px solid var(--line);
-      padding: 1.1rem 0;
-    }
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 0.85rem;
-      color: inherit;
-      text-decoration: none;
-      font-weight: 700;
-      letter-spacing: 0.02em;
-      font-size: 1.35rem;
-    }
-    .mark {
-      width: 2.1rem;
-      height: 2.1rem;
-      flex: 0 0 2.1rem;
-      border: 3px solid var(--accent);
-      border-radius: 0.28rem;
-      position: relative;
-      background: #111;
-    }
-    .mark::after {
-      content: "";
-      position: absolute;
-      right: -3px;
-      top: -3px;
-      width: 0.7rem;
-      height: 0.7rem;
-      background: var(--accent);
-    }
-    nav {
-      margin-top: 0.85rem;
-    }
-    nav ul {
-      list-style: none;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.85rem 1.4rem;
-      margin: 0;
-      padding: 0;
-    }
-    nav a { font-weight: 600; }
-    main { padding: 2.4rem 0 3.5rem; }
-    h1, h2 {
-      line-height: 1.2;
-      letter-spacing: 0.01em;
-      font-weight: 750;
-      margin: 0 0 0.85rem;
-    }
-    h1 { font-size: clamp(2.1rem, 6vw, 3rem); }
-    h2 {
-      font-size: clamp(1.6rem, 4.5vw, 2.05rem);
-      margin-top: 0;
-    }
-    p { margin: 0 0 1.05rem; }
-    .lede {
-      font-size: 1.4rem;
-      font-weight: 500;
-      max-width: 40rem;
-    }
-    .wink {
-      color: var(--accent);
-      font-weight: 650;
-    }
-    section {
-      margin: 2.6rem 0 0;
-      padding: 1.5rem 0 0;
-      border-top: 1px solid var(--line);
-    }
-    .hero { border-top: 0; padding-top: 0.2rem; margin-top: 0; }
-    .card {
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: 0.6rem;
-      padding: 1.35rem 1.35rem 1.15rem;
-    }
-    .card-art {
-      display: block;
-      width: 100%;
-      height: auto;
-      border-radius: 0.35rem;
-      margin: 0 0 0.85rem;
-      background: #0b0b0b;
-    }
-    .price {
-      font-size: 1.5rem;
-      font-weight: 750;
-      margin: 0.4rem 0 0.8rem;
-    }
-    .price span { color: var(--accent); }
-    dl { margin: 0 0 1rem; }
-    dt { font-weight: 700; margin-top: 0.7rem; }
-    dd { margin: 0.15rem 0 0; }
-    .tagline {
-      color: var(--muted);
-      font-weight: 600;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      font-size: 0.95rem;
-      margin-bottom: 1rem;
-    }
-    .cashtag {
-      font-size: 1.7rem;
-      font-weight: 750;
-      letter-spacing: 0.04em;
-      display: inline-block;
-      margin: 0.2rem 0 0.8rem;
-    }
-    footer {
-      border-top: 1px solid var(--line);
-      padding: 1.6rem 0 2.4rem;
-      color: var(--muted);
-      font-size: 1.1rem;
-    }
-    footer p { margin: 0 0 0.5rem; }
-
-    .signup {
-      margin: 1.15rem 0 1rem;
-      max-width: 26rem;
-    }
-    .signup label {
-      display: block;
-      font-weight: 650;
-      color: var(--fg);
-      margin: 0 0 0.4rem;
-    }
-    .signup .row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.5rem;
-    }
-    .signup input[type="email"] {
-      flex: 1 1 12rem;
-      min-width: 0;
-      background: var(--card);
-      color: var(--fg);
-      border: 1px solid var(--line);
-      border-radius: 0.35rem;
-      padding: 0.55rem 0.7rem;
-      font: inherit;
-      font-size: 1rem;
-    }
-    .signup button {
-      background: var(--accent);
-      color: #111;
-      border: 0;
-      border-radius: 0.35rem;
-      padding: 0.55rem 1rem;
-      font: inherit;
-      font-size: 1rem;
-      font-weight: 700;
-      cursor: pointer;
-    }
-    .signup button:hover { filter: brightness(1.08); }
-    .signup .note {
-      margin: 0.55rem 0 0;
-      font-size: 0.95rem;
-    }
-    .signup .honey {
-      position: absolute;
-      left: -10000px;
-      width: 1px;
-      height: 1px;
-      overflow: hidden;
-    }
-  </style>
+  <meta name="color-scheme" content="dark light">
+  <meta name="description" content="OneCore Tech — Independent Technology Portfolio of Jose 'Joey' Rosario (Marion, South Carolina). Verifiable computing systems, LightTube computer optical simulations, fault-tolerant logic, and ancient-to-modern mathematical research.">
+  <title>OneCore Tech — Jose "Joey" Rosario | Technology Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <a class="skip" href="#content">Skip to content</a>
-  <header>
-    <div class="wrap">
-      <a class="brand" href="#content">
-        <span class="mark" aria-hidden="true"></span>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="#top" aria-label="OneCore Tech home">
+        <span class="brand-mark" aria-hidden="true">OC</span>
         <span>OneCore Tech</span>
       </a>
-      <nav aria-label="Page">
-        <ul>
-          <li><a href="#about">About</a></li>
-          <li><a href="#rubik">Rubik</a></li>
-          <li><a href="#ppu">PPU</a></li>
-          <li><a href="#services">Services</a></li>
+
+      <nav aria-label="Primary">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#founder">Founder's Bio</a></li>
+          <li><a href="#portfolio">Research Portfolio</a></li>
+          <li><a href="#methodology">Methodology</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
+
+      <div class="nav-controls">
+        <button class="icon-btn" id="text-toggle" type="button" aria-label="Toggle larger text size" aria-pressed="false">A+</button>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle light or dark theme">Light</button>
+        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      </div>
     </div>
   </header>
-  <main id="content" class="wrap">
-    <section class="hero" aria-labelledby="hero-title">
-      <p class="tagline">Build · Compute · Create · Beyond</p>
-      <h1 id="hero-title">OneCore Tech builds Rubik.</h1>
-      <p class="lede">Rubik is an intelligent operating fabric. Designed and partly built. Not yet running on a device. We keep the claims as tight as the work, <span class="wink">and we leave a little room for a grin</span>.</p>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <canvas id="optical-canvas" aria-hidden="true"></canvas>
+      <div class="container hero-inner">
+        <div class="eyebrow">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          <span>Independent Research Portfolio · Dec 17, 2026</span>
+        </div>
+        <h1>Jose &ldquo;Joey&rdquo; Rosario<br>Founder, OneCore Tech</h1>
+        <p class="hero-lead">
+          A self-taught, visually impaired founder directing an AI-augmented research operation from Marion, South Carolina — building verifiable computing systems, LightTube computer optical simulations, fault-tolerant logic, and ancient-to-modern mathematical rediscoveries with every control, receipt, and dead end on the record.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="OneCore-Technology-Portfolio-2026.pdf" download>Download Portfolio PDF</a>
+          <a class="btn btn-secondary" href="#founder">Read Founder's Bio</a>
+          <a class="btn btn-secondary" href="#contact">Contact &amp; Review</a>
+        </div>
+        <div class="disclaimer-banner" role="note">
+          <strong>Honest scope &amp; IP notice:</strong> OneCore Tech has <strong>not</strong> fabricated any physical optical, photonic, or quantum device. All LightTube computer, kink, and optical/photonic results are <strong>verified simulations</strong> on conventional silicon. High-level verified outcomes are presented here; underlying mechanisms and blueprints are held for technical review under appropriate terms.
+        </div>
+      </div>
     </section>
 
-    <section id="about" aria-labelledby="about-title">
-      <h2 id="about-title">About</h2>
-      <p>OneCore Tech is Joey (Jose Rosario)’s compute company, working from Marion, South Carolina. Rubik is the product.</p>
-      <p>I built everything using Claude, Gemini and Grok.</p>
+    <div class="metrics-strip" aria-label="Verified research corpus metrics">
+      <div class="container metrics-grid">
+        <div class="metric-card">
+          <div class="metric-value" data-count="7533" data-suffix="+">7,533+</div>
+          <div class="metric-label">Lines in the Master General Research Paper with reproducible scripts &amp; JSON logs</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value" data-count="58">58</div>
+          <div class="metric-label">Verified cross-domain synergies across systems, optics, and mathematics</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value" data-count="73">73</div>
+          <div class="metric-label">Logged verified discoveries with fixed seeds and adversarial controls</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value" data-count="59">59</div>
+          <div class="metric-label">Documented closed dead ends kept on record as honest negative controls</div>
+        </div>
+      </div>
+    </div>
+
+    <section id="founder">
+      <div class="container">
+        <div class="section-kicker">Founder's Bio</div>
+        <h2>Why OneCore Exists</h2>
+        <p class="section-intro">
+          No corporate PR, no borrowed pedigree — just the real story of how this research started and how I run it.
+        </p>
+
+        <div class="founder-grid">
+          <article class="bio-card reveal">
+            <p>
+              I'm Jose &ldquo;Joey&rdquo; Rosario. I'm 31, based in Marion, South Carolina, and I'm completely self-taught. I don't have a university degree, a formal lab, or institutional backing. From the time I was 16 until I became disabled at 22, I worked regular jobs — a car wash down the street, Taco Bell, Laps Meats, UPS, and caring for family as a manny — and later earned my HiSET and became a certified massage therapist.
+            </p>
+            <p>
+              I live with type 1 brittle diabetes, neuropathy, and severe vision loss — I am blind in my left eye and have a cataract in my right. When I started losing my sight, I didn't want to lose my independence with it. I started OneCore Tech because I wanted my self-reliance back, and I believed AI could help me control my own computer, keep building, and turn one determined mind into a serious research operation.
+            </p>
+            <div class="bio-quote">
+              &ldquo;My disability is part of who I am and part of why OneCore exists. It is context, not a request. Judge the work itself.&rdquo;
+            </div>
+            <p>
+              I direct every piece of this research myself. I set the questions, define what counts as proof, design the verification gates, and decide what stays and what gets cut. AI agents carry out implementation, parameter sweeps, and test runs under my direction, and nothing gets accepted until it beats its controls.
+            </p>
+            <p>
+              I treat independent research like a real lab: adversarial controls, fixed seeds, honest status labels, corrections published against my own earlier claims, and 59 documented dead ends kept right beside the 73 verified discoveries. I'm not asking to be judged on a résumé — I'm asking to be judged on the record.
+            </p>
+          </article>
+
+          <aside class="founder-aside reveal" aria-label="Founder quick facts">
+            <div class="aside-box">
+              <h3>Operating Model</h3>
+              <ul class="fact-list">
+                <li><strong>Director:</strong> Jose &ldquo;Joey&rdquo; Rosario (Marion, SC)</li>
+                <li><strong>Structure:</strong> One-operator, AI-augmented research director with one consolidated knowledge base</li>
+                <li><strong>Standard:</strong> Controls first, bad news first, zero unverified claims</li>
+                <li><strong>Positioning:</strong> Disability-inclusive founder &amp; AI-forward independent R&amp;D</li>
+              </ul>
+            </div>
+            <div class="aside-box">
+              <h3>Skills Demonstrated</h3>
+              <ul class="fact-list">
+                <li>Computer architecture &amp; gate-level verification</li>
+                <li>Self-hosted compiler construction (x86-64 &amp; ARM)</li>
+                <li>Custom boot chains, OS runtimes &amp; security auditing</li>
+                <li>Exact-arithmetic simulation &amp; adversarial experimental design</li>
+                <li>Ancient-to-modern mathematical &amp; engineering reverse-engineering</li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </div>
     </section>
 
-    <section id="rubik" aria-labelledby="rubik-title">
-      <h2 id="rubik-title">Rubik</h2>
-      <p>Rubik is OneCore Tech’s operating system (Rubik OS) and intelligent operating fabric. Parts of it are built — including Pure-P OS components and a framebuffer Endgame demo verified in QEMU — while the whole design is still in progress. It is not production-ready, it is not yet running on physical hardware, and Rubik is not for sale.</p>
-      <p>The aim is procedural creation of movies, games, 3D worlds, images, robotics, and diffusion. That is the destination. The road is still under construction, and we will not pretend otherwise.</p>
+    <section id="portfolio">
+      <div class="container">
+        <div class="section-kicker">Research Portfolio</div>
+        <h2>Guarded High-Level Scope &amp; Verified Outcomes</h2>
+        <p class="section-intro">
+          Filter by stage to see what is installed and running on hardware today versus what is verified in simulation. Proprietary designs, methods, and fault-correction mechanisms are held for review under NDA.
+        </p>
+
+        <div class="filter-bar" role="group" aria-label="Filter research portfolio">
+          <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All Pillars</button>
+          <button class="filter-btn" type="button" data-filter="built" aria-pressed="false">Built &amp; Running</button>
+          <button class="filter-btn" type="button" data-filter="sim" aria-pressed="false">Verified Simulation</button>
+          <button class="filter-btn" type="button" data-filter="ancient" aria-pressed="false">Ancient-to-Modern</button>
+        </div>
+
+        <div class="cards-grid">
+          <article class="card reveal" data-category="built">
+            <div class="card-top">
+              <h3>P Language &amp; Self-Hosted Compiler</h3>
+              <span class="badge badge-built">Built &amp; Running</span>
+            </div>
+            <p>
+              One custom systems language and self-hosted compiler building the same source across proof and native forms, targeting both x86-64 and ARM.
+            </p>
+            <ul class="outcome-list">
+              <li><strong>Native rebuild speed-ups (same bytes out):</strong> fluid simulation 101.3 s &rarr; 0.43 s; particle field 14.7 s &rarr; 0.26 s; voice blend 675 s &rarr; 3.4 s.</li>
+              <li><strong>Drawing-engine optimization:</strong> 74&times; less counted work per frame, 10/10 byte-identical frames matched on emulated ARM Cortex-A76.</li>
+            </ul>
+          </article>
+
+          <article class="card reveal" data-category="built">
+            <div class="card-top">
+              <h3>Rubik Core &amp; Single-Core Computer (one-u64)</h3>
+              <span class="badge badge-built">Built &amp; Running</span>
+            </div>
+            <p>
+              A unified OS/runtime core and gate-level integer computer running on Joey's own start-up stage and service manager on Lenovo hardware.
+            </p>
+            <ul class="outcome-list">
+              <li><strong>Rubik runtime:</strong> 537 commands served from 444 programs; <strong>1,776 / 1,776</strong> bit flips caught in runtime integrity audit.</li>
+              <li><strong>Gate-level fault check:</strong> <strong>0 of 1,482</strong> silent planted single-gate faults after adding check rails (down from 221 silent).</li>
+              <li><strong>Efficiency:</strong> <strong>28&times;</strong> fewer logic operations on benchmark compared to the earlier LightTube computer model.</li>
+            </ul>
+          </article>
+
+          <article class="card reveal" data-category="sim">
+            <div class="card-top">
+              <h3>LightTube Computer &amp; Fault-Tolerant Logic</h3>
+              <span class="badge badge-sim">Verified Simulation</span>
+            </div>
+            <p>
+              Exhaustive simulation of fault-tolerant integer logic and adaptive error resilience for the LightTube computer architecture (simulation-only; blueprints held for technical review).
+            </p>
+            <ul class="outcome-list">
+              <li><strong>Exhaustive single-fault check:</strong> <strong>0 silent errors and 0 hangs across 11.6M+</strong> simulated single-fault cases, 0 silent results in 40,000 double faults, and 0 false alarms across five benchmark programs.</li>
+              <li><strong>Adaptive burst resilience:</strong> <strong>0 wrong rows across 8 million</strong> simulated burst-error rows (an earlier single-signal version failed with 22 wrong rows and is logged).</li>
+              <li><strong>Balanced 64-lane parity &amp; residue ledgers:</strong> 100% single-residue and compensating-error catch rate in simulation.</li>
+            </ul>
+          </article>
+
+          <article class="card reveal" data-category="sim">
+            <div class="card-top">
+              <h3>Optical &amp; Photonic Computing Simulations</h3>
+              <span class="badge badge-sim">Verified Simulation</span>
+            </div>
+            <p>
+              Exact-arithmetic wave optics and simulated LightTube logic tested against scrambled and planted-fault controls. No physical optical hardware has been fabricated.
+            </p>
+            <ul class="outcome-list">
+              <li><strong>Simulated LightTube gates:</strong> NAND logic with zero errors across tens of thousands of noisy runs; 4-bit adder correct on all <strong>256 / 256</strong> sums.</li>
+              <li><strong>Exact wave-optics mirrors:</strong> ~4&times;10<sup>&minus;10</sup> transmission at design frequency with exact energy conservation vs. scrambled control.</li>
+              <li><strong>Cross-domain optical diagnostics:</strong> <strong>98%</strong> detection of 1,482 planted faults; a separate photon-switching compute concept was ruled out and logged as a closed dead end.</li>
+            </ul>
+          </article>
+
+          <article class="card reveal" data-category="ancient">
+            <div class="card-top">
+              <h3>Ancient Math &amp; Historical Science Rediscovery</h3>
+              <span class="badge badge-sim">Verified Simulation</span>
+            </div>
+            <p>
+              Reverse-engineering high-precision ancient feats into exact-arithmetic computational models tested against random and planted-fault controls, then applying verified safeguards forward into modern computing.
+            </p>
+            <ul class="outcome-list">
+              <li><strong>Historical confirmations:</strong> Re-measured Babylonian/Plimpton arithmetic, Maya Venus corrections, Indian sine tables, and Egyptian fraction tables (logged honestly as confirmations of scholarship, not new theorems).</li>
+              <li><strong>Precision mechanisms:</strong> Modeled Antikythera pin-and-slot gearing for lunar anomaly and Ptolemy's equant with literature checks logged.</li>
+              <li><strong>Forward application:</strong> Verified residue and parity methods adapted as modern fault-detection and error-budget checks.</li>
+            </ul>
+          </article>
+
+          <article class="card reveal" data-category="built">
+            <div class="card-top">
+              <h3>Publicly Tracked Open Issues &amp; Limits</h3>
+              <span class="badge badge-partial">Honest Record</span>
+            </div>
+            <p>
+              Real labs publish their limits and open defects alongside their wins. Every caveat below is tracked openly in the corpus.
+            </p>
+            <ul class="outcome-list">
+              <li><strong>Compiler fix in progress:</strong> A Dec 17 large-program compiler fault affected 2 of 545 scanned programs; both were repaired and the general fix is still being proven.</li>
+              <li><strong>Launch-time check:</strong> Integrity gap identified during the 444-program audit; check is designed and awaits installation.</li>
+              <li><strong>Review status:</strong> Not yet peer-reviewed; Oct 18, 2026 patent drafts exist and remain unfiled. Simulating light on silicon cannot outrun silicon itself without real optical hardware.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <section id="ppu" aria-labelledby="ppu-title">
-      <h2 id="ppu-title">PPU</h2>
-      <p>HISA5 is the soft-chip PPU design in P. A hardware PPU chip remains a design proposal only.</p>
+    <section id="methodology">
+      <div class="container">
+        <div class="section-kicker">Evidence Standard</div>
+        <h2>Status Taxonomy &amp; Lab Methodology</h2>
+        <p class="section-intro">
+          Every claim in the 7,533-line corpus carries one of five strict status labels and must survive adversarial controls before entering the record.
+        </p>
+
+        <div class="taxonomy-grid reveal">
+          <div class="tax-item">
+            <span class="badge badge-built">Built &amp; Running</span>
+            <p>Installed and measured directly on Joey's Lenovo hardware under OneCore's own start-up chain.</p>
+          </div>
+          <div class="tax-item">
+            <span class="badge badge-sim">Verified Simulation</span>
+            <p>Exact or Monte Carlo model on silicon that beats random, scrambled, or planted-fault controls. Not physical hardware.</p>
+          </div>
+          <div class="tax-item">
+            <span class="badge badge-partial">Partial Mechanism</span>
+            <p>Part of the mechanism is verified; open parts are explicitly marked as open.</p>
+          </div>
+          <div class="tax-item">
+            <span class="badge badge-closed">Closed Dead End</span>
+            <p>Tested and ruled out, logged with the exact number that killed it so effort is never wasted twice.</p>
+          </div>
+        </div>
+
+        <div class="accordion reveal">
+          <div class="acc-item">
+            <button class="acc-trigger" type="button" aria-expanded="true" aria-controls="acc-1">
+              <span>1. Controls First &amp; Adversarial Gates</span>
+              <span class="acc-icon" aria-hidden="true">&minus;</span>
+            </button>
+            <div class="acc-panel" id="acc-1">
+              A result counts only if it beats a control. Random and scrambled-input controls rule out chance, planted faults prove a checker can actually fail, and random-walk null gates test whether sequence order alone explains a pattern.
+            </div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-trigger" type="button" aria-expanded="false" aria-controls="acc-2">
+              <span>2. Literature Checks Before Novelty Claims</span>
+              <span class="acc-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="acc-panel" id="acc-2" hidden>
+              Whenever prior scholarship already established a result, it is logged honestly as a confirmation or reproduction — never dressed up as a new theorem.
+            </div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-trigger" type="button" aria-expanded="false" aria-controls="acc-3">
+              <span>3. Reproducibility &amp; Technical Review</span>
+              <span class="acc-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="acc-panel" id="acc-3" hidden>
+              Simulation runs use fixed seeds and preserve raw scripts and JSON logs. The full 7,533-line Master Research Paper, benchmark receipts, and technical dossier are available to serious investors, grant reviewers, and academic labs under appropriate terms.
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <section id="services" aria-labelledby="services-title">
-      <h2 id="services-title">Services</h2>
-      <article class="card" aria-labelledby="audit-title">
-        <h3 id="audit-title" style="margin:0 0 0.5rem;font-size:1.4rem;">AI Audit + Token-Efficiency Checklist</h3>
-        <p class="price"><span>$50</span></p>
-        <p>One combined service: a general AI cost audit from the logs or screenshots you share, plus a token-efficiency checklist covering prompt, caching, and model-routing waste cuts. You keep the bot. Your wallet can stop sighing.</p>
-        <dl>
-          <dt>What you get</dt>
-          <dd>A written receipt of where tokens and AI spend go — repeated reads, oversized memory or context, loops, the wrong model tier, prompt waste, cache misses, and model-routing waste — plus a ranked list of fixes with estimated savings drawn from your own data, and a keepable token-efficiency checklist.</dd>
-          <dt>How it works</dt>
-          <dd>You share logs or usage screenshots. No account access is needed. Payment is Cash App only, to $HOZEBEE.</dd>
-          <dt>Honest limit</dt>
-          <dd>Estimates come from the data you share. We do not promise a specific savings figure. The audit and the token checklist are no longer sold as separate listings.</dd>
-        </dl>
-      </article>
-      <article class="card" aria-labelledby="logo-title" style="margin-top:1.25rem;border-top:4px solid #FFC23D;border-bottom:4px solid #DEF7FD;">
-        <h3 id="logo-title" style="margin:0 0 0.5rem;font-size:1.4rem;"><a href="logo.html">Particle logo animations</a></h3>
-        <img class="card-art" src="landing-assets/P-LOGO-CARD-20261114.gif" width="480" height="300" alt="OneCore Tech logo assembling from gold and ice-blue particles on a dark field">
-        <p class="price"><span>$75</span></p>
-        <p>You send a logo, vector preferred. We return a short custom particle reveal rendered on a dark background only as a GIF and an HD MP4, made in our own toolchain. Not a template drop-in. The particles take direction well.</p>
-        <dl>
-          <dt>What you get</dt>
-          <dd>One custom short logo animation rendered on a dark background only, GIF and HD MP4, with one revision included.</dd>
-          <dt>How it works</dt>
-          <dd>Payment is Cash App only, up front, to $HOZEBEE. No same-day turnaround promise.</dd>
-          <dt>Honest limit</dt>
-          <dd>It is a short motion piece on a dark background, not a full video production and not same-day delivery.</dd>
-        </dl>
-      </article>
-      <article class="card" aria-labelledby="linux-title" style="margin-top:1.25rem;">
-        <h3 id="linux-title" style="margin:0 0 0.5rem;font-size:1.4rem;"><a href="linux.html">Linux build and portability write-up</a></h3>
-        <p class="price"><span>$60</span></p>
-        <p>You send the code and build files. We check whether your builds come out the same each time, static linking, x86-64 and ARM64 compatibility, and dependencies. Then we tell you plainly what breaks and how to fix it.</p>
-        <dl>
-          <dt>What you get</dt>
-          <dd>A 2–4 page report with ranked fixes, one revision included, usually about one day after the files arrive.</dd>
-          <dt>How it works</dt>
-          <dd>You send files. We never log into your machines. Payment is Cash App only, to $HOZEBEE.</dd>
-          <dt>Honest limit</dt>
-          <dd>It is a written review of the files you share, not a guarantee that every bug is found.</dd>
-        </dl>
-      </article>
-      <article class="card" aria-labelledby="more-offers-title" style="margin-top:1.25rem;">
-        <h3 id="more-offers-title" style="margin:0 0 0.5rem;font-size:1.4rem;">More offers, guides &amp; checklists</h3>
-        <p>All paid up front via Cash App <strong>$HOZEBEE</strong>. Portfolio also on <a href="https://contra.com/joey_rosario_2qx58j4p/work">Contra</a>.</p>
-        <ul style="margin:0.5rem 0 0;padding-left:1.3rem;">
-          <li><a href="audit.html">AI Audit + Token-Efficiency Checklist</a> — <strong>$50</strong></li>
-          <li><a href="logo.html">Particle logo animations</a> (dark background only) — <strong>$75</strong></li>
-          <li><a href="linux.html">Linux build and portability write-up</a> — <strong>$60</strong></li>
-          <li><a href="physics.html">Physics &amp; Engineering One-Pager</a> — <strong>$60</strong></li>
-          <li><a href="bundle.html">3-Month Token-Cost Snapshot (prepaid)</a> — <strong>$75</strong></li>
-          <li><a href="ai-starter.html">Small-Business AI Starter Sheet</a> — <strong>$45</strong></li>
-          <li><a href="expense-sheet.html">Solo-founder weekly expense sheet</a> — <strong>$25</strong></li>
-          <li><a href="outreach-pack.html">Cold Outreach Pitch Pack</a> — <strong>$25</strong></li>
-          <li><a href="ai-checklist.html">Small Business AI Readiness Checklist</a> — <strong>$20</strong></li>
-          <li><a href="linux-quickstart.html">Linux quick-start cheat sheet</a> — <strong>$15</strong></li>
-          <li><a href="cashapp-checklist.html">Get paid same day: solo seller checklist</a> — <strong>$7</strong></li>
-        </ul>
-      </article>
-    </section>
+    <section id="contact">
+      <div class="container">
+        <div class="section-kicker">Contact &amp; Collaboration</div>
+        <h2>Let's Review the Work Together</h2>
+        <p class="section-intro">
+          Every headline number on this page has a receipt, a control, and a status label behind it. Reach out directly to request the technical dossier or schedule a live walkthrough.
+        </p>
 
-    <section id="contact" aria-labelledby="contact-title">
-      <h2 id="contact-title">Contact</h2>
-      <p>For inquiries, project files, and support, email <a href="mailto:jrosario6595@gmail.com">jrosario6595@gmail.com</a>.</p>
-      <p>For payments, use Cash App only:</p>
-      <p class="cashtag"><a href="https://cash.app/$HOZEBEE">$HOZEBEE</a></p>
+        <div class="contact-grid">
+          <div class="contact-card reveal">
+            <div class="contact-row">
+              <div>
+                <span class="contact-label">Email</span>
+                <a class="contact-val" href="mailto:jrosario6595@gmail.com">jrosario6595@gmail.com</a>
+              </div>
+              <button class="copy-btn" type="button" data-copy="jrosario6595@gmail.com" data-copy-label="Email">Copy Email</button>
+            </div>
+
+            <div class="contact-row">
+              <div>
+                <span class="contact-label">Phone</span>
+                <a class="contact-val" href="tel:+16897778274">(689) 777-8274</a>
+              </div>
+              <button class="copy-btn" type="button" data-copy="(689) 777-8274" data-copy-label="Phone number">Copy Phone</button>
+            </div>
+
+            <div class="contact-row">
+              <div>
+                <span class="contact-label">Location</span>
+                <span class="contact-val" style="color: var(--fg);">Marion, South Carolina</span>
+              </div>
+            </div>
+
+            <div class="cta-row" style="margin: 1.4rem 0 0;">
+              <a class="btn btn-primary" href="OneCore-Technology-Portfolio-2026.pdf" download>Download Full Portfolio PDF</a>
+              <a class="btn btn-secondary" href="mailto:jrosario6595@gmail.com?subject=OneCore%20Tech%20Portfolio%20Inquiry">Send Email</a>
+            </div>
+          </div>
+
+          <div class="aside-box reveal">
+            <h3>What OneCore Tech Is Seeking</h3>
+            <ul class="audience-list">
+              <li><strong>Disability-inclusive investors &amp; accelerators</strong> who evaluate work product, experimental rigor, and verifiable outcomes over pedigree.</li>
+              <li><strong>Seed &amp; non-dilutive grant partners</strong> supporting deep-tech computing architecture and fault-tolerant systems research.</li>
+              <li><strong>University &amp; academic collaborators</strong> (especially photonic, optical, and computing-architecture labs) willing to review live simulations, reproducible benchmarks, and test results independently.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
     </section>
   </main>
-  <footer>
-    <div class="wrap">
-      <p>OneCore Tech · Marion, South Carolina · 2026</p>
-      <p>Rubik is a product of OneCore Tech (not for sale). Built with Claude, Gemini and Grok.</p>
 
-      <!-- P-family: P-EMAIL-CAPTURE-20261115, footer signup via FormSubmit, COO, Nov 15 2026 -->
-      <form class="signup" action="https://formsubmit.co/b9afc0cb3d2cc8afc483fb2d9d8ebf8b" method="POST">
-        <input type="hidden" name="_subject" value="New OneCore Tech signup">
-        <input type="hidden" name="_next" value="https://onecoretech.co/thanks.html">
-        <input type="hidden" name="_template" value="table">
-        <label for="signup-email">Email</label>
-        <div class="row">
-          <input id="signup-email" type="email" name="email" required autocomplete="email" inputmode="email" spellcheck="false">
-          <button type="submit">Sign up</button>
-        </div>
-        <p class="note">Get OneCore Tech updates. We email occasionally. Cash App only for any paid offers.</p>
-        <div class="honey" aria-hidden="true">
-          <label for="signup-company">Company</label>
-          <input id="signup-company" type="text" name="_honey" tabindex="-1" autocomplete="off">
-        </div>
-      </form>
+  <footer>
+    <div class="container footer-inner">
+      <div>&copy; 2026 OneCore Tech &middot; Jose &ldquo;Joey&rdquo; Rosario &middot; Marion, South Carolina</div>
+      <div>Portfolio current as of December 17, 2026 &middot; <a href="OneCore-Technology-Portfolio-2026.pdf" download>PDF Dossier</a></div>
     </div>
   </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js" defer></script>
 </body>
 </html>
