@@ -2,7 +2,7 @@
   const root = document.documentElement;
   const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  // 1. Theme & Large-Text Accessibility Controls
+  // 1. Accessibility Controls (Theme + Large Text)
   const themeBtn = document.getElementById("theme-toggle");
   const textBtn = document.getElementById("text-toggle");
 
@@ -22,6 +22,7 @@
   root.setAttribute("data-text-scale", savedScale);
   if (textBtn) {
     textBtn.setAttribute("aria-pressed", savedScale === "large" ? "true" : "false");
+    textBtn.textContent = savedScale === "large" ? "A-" : "A+";
     textBtn.addEventListener("click", () => {
       const next = root.getAttribute("data-text-scale") === "large" ? "normal" : "large";
       root.setAttribute("data-text-scale", next);
@@ -29,10 +30,9 @@
       textBtn.setAttribute("aria-pressed", next === "large" ? "true" : "false");
       textBtn.textContent = next === "large" ? "A-" : "A+";
     });
-    textBtn.textContent = savedScale === "large" ? "A-" : "A+";
   }
 
-  // 2. Mobile Menu Drawer
+  // 2. Mobile Navigation Drawer
   const menuBtn = document.getElementById("menu-toggle");
   const navList = document.getElementById("nav-links");
   if (menuBtn && navList) {
@@ -48,7 +48,7 @@
     });
   }
 
-  // 3. Scrollspy Active Nav Link
+  // 3. Scrollspy Active Navigation
   const sections = Array.from(document.querySelectorAll("main section[id]"));
   const navLinks = Array.from(document.querySelectorAll(".nav-links a[href^='#']"));
   if ("IntersectionObserver" in window && sections.length && navLinks.length) {
@@ -63,99 +63,31 @@
           }
         });
       },
-      { rootMargin: "-30% 0px -55% 0px" }
+      { rootMargin: "-28% 0px -58% 0px" }
     );
-    sections.forEach((sec) => spy.observe(sec));
+    sections.forEach((s) => spy.observe(s));
   }
 
-  // 4. Reveal-on-Scroll & Animated Corpus Counters
-  const revealEls = document.querySelectorAll(".reveal");
+  // 4. Smooth Scroll-Triggered Reveals
+  const reveals = document.querySelectorAll(".reveal");
   if (prefersReducedMotion || !("IntersectionObserver" in window)) {
-    revealEls.forEach((el) => el.classList.add("visible"));
+    reveals.forEach((el) => el.classList.add("visible"));
   } else {
-    const revObs = new IntersectionObserver(
-      (entries, obs) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("visible");
-            obs.unobserve(entry.target);
+    const obs = new IntersectionObserver(
+      (entries, o) => {
+        entries.forEach((e) => {
+          if (e.isIntersecting) {
+            e.target.classList.add("visible");
+            o.unobserve(e.target);
           }
         });
       },
       { threshold: 0.1 }
     );
-    revealEls.forEach((el) => revObs.observe(el));
+    reveals.forEach((el) => obs.observe(el));
   }
 
-  const counters = document.querySelectorAll("[data-count]");
-  const animateCount = (el) => {
-    const target = Number(el.getAttribute("data-count"));
-    const suffix = el.getAttribute("data-suffix") || "";
-    if (prefersReducedMotion || !Number.isFinite(target)) {
-      el.textContent = target.toLocaleString() + suffix;
-      return;
-    }
-    const duration = 750;
-    const start = performance.now();
-    const step = (now) => {
-      const t = Math.min(1, (now - start) / duration);
-      const eased = 1 - Math.pow(1 - t, 3);
-      el.textContent = Math.round(target * eased).toLocaleString() + suffix;
-      if (t < 1) requestAnimationFrame(step);
-    };
-    requestAnimationFrame(step);
-  };
-
-  if ("IntersectionObserver" in window && counters.length) {
-    const cObs = new IntersectionObserver(
-      (entries, obs) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            animateCount(entry.target);
-            obs.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.25 }
-    );
-    counters.forEach((c) => cObs.observe(c));
-  } else {
-    counters.forEach(animateCount);
-  }
-
-  // 5. Interactive Portfolio Pillar Filter
-  const filterBtns = document.querySelectorAll(".filter-btn");
-  const cards = document.querySelectorAll(".card[data-category]");
-  filterBtns.forEach((btn) => {
-    btn.addEventListener("click", () => {
-      const filter = btn.getAttribute("data-filter");
-      filterBtns.forEach((b) => {
-        const active = b === btn;
-        b.classList.toggle("active", active);
-        b.setAttribute("aria-pressed", active ? "true" : "false");
-      });
-      cards.forEach((card) => {
-        const cat = card.getAttribute("data-category");
-        const show = filter === "all" || cat === filter;
-        card.classList.toggle("hidden", !show);
-      });
-    });
-  });
-
-  // 6. Accessible Methodology Accordion
-  document.querySelectorAll(".acc-trigger").forEach((trigger) => {
-    trigger.addEventListener("click", () => {
-      const expanded = trigger.getAttribute("aria-expanded") === "true";
-      const panelId = trigger.getAttribute("aria-controls");
-      const panel = panelId ? document.getElementById(panelId) : null;
-      trigger.setAttribute("aria-expanded", expanded ? "false" : "true");
-      const icon = trigger.querySelector(".acc-icon");
-      if (icon) icon.textContent = expanded ? "+" : "−";
-      if (panel) panel.hidden = expanded;
-    });
-  });
-
-  // 7. Copy Contact Info with Live Toast
+  // 5. Copy-to-Clipboard with Live Toast
   const toast = document.getElementById("toast");
   let toastTimer = null;
   const showToast = (msg) => {
@@ -168,24 +100,27 @@
 
   document.querySelectorAll("[data-copy]").forEach((btn) => {
     btn.addEventListener("click", async () => {
-      const text = btn.getAttribute("data-copy");
-      const label = btn.getAttribute("data-copy-label") || "Copied";
+      const value = btn.getAttribute("data-copy");
+      const label = btn.getAttribute("data-copy-label") || "Value";
       try {
-        await navigator.clipboard.writeText(text);
-        showToast(`${label} copied to clipboard`);
+        await navigator.clipboard.writeText(value);
+        showToast(`${label} copied`);
       } catch {
-        showToast(`${label}: ${text}`);
+        showToast(`${label}: ${value}`);
       }
     });
   });
 
-  // 8. Subtle Optical Wave Canvas Backdrop (auto-pauses under reduced motion)
-  const canvas = document.getElementById("optical-canvas");
-  if (canvas && !prefersReducedMotion) {
+  // 6. Sacred-Geometry Sunflower Spiral & Optical Lattice Canvas (pure visual art)
+  const canvas = document.getElementById("geometry-canvas");
+  if (canvas) {
     const ctx = canvas.getContext("2d");
     let w = 0;
     let h = 0;
-    let phase = 0;
+    let tick = 0;
+    let pointerX = 0;
+    let pointerY = 0;
+
     const resize = () => {
       const dpr = Math.min(window.devicePixelRatio || 1, 2);
       w = canvas.clientWidth;
@@ -197,27 +132,99 @@
     resize();
     window.addEventListener("resize", resize, { passive: true });
 
-    const draw = () => {
+    window.addEventListener(
+      "pointermove",
+      (ev) => {
+        pointerX = (ev.clientX / Math.max(1, window.innerWidth) - 0.5) * 18;
+        pointerY = (ev.clientY / Math.max(1, window.innerHeight) - 0.5) * 14;
+      },
+      { passive: true }
+    );
+
+    const GOLDEN_ANGLE = Math.PI * (3 - Math.sqrt(5));
+
+    const render = () => {
       ctx.clearRect(0, 0, w, h);
-      const waves = [
-        { amp: 24, freq: 0.0055, speed: 0.012, y: h * 0.36, alpha: 0.22 },
-        { amp: 18, freq: 0.0085, speed: -0.009, y: h * 0.56, alpha: 0.16 },
-        { amp: 14, freq: 0.011, speed: 0.007, y: h * 0.72, alpha: 0.12 }
-      ];
-      waves.forEach((wv) => {
+
+      // Subtle optical lattice waveguide filaments
+      const cols = 7;
+      const rows = 4;
+      ctx.strokeStyle = "rgba(36, 87, 166, 0.16)";
+      ctx.lineWidth = 1;
+      for (let i = 1; i < cols; i++) {
+        const x = (w / cols) * i + pointerX * 0.25;
         ctx.beginPath();
-        for (let x = 0; x <= w; x += 10) {
-          const y = wv.y + Math.sin(x * wv.freq + phase * wv.speed * 60) * wv.amp;
-          if (x === 0) ctx.moveTo(x, y);
-          else ctx.lineTo(x, y);
-        }
-        ctx.strokeStyle = `rgba(242, 208, 122, ${wv.alpha})`;
-        ctx.lineWidth = 1.5;
+        ctx.moveTo(x, 0);
+        ctx.lineTo(x, h);
         ctx.stroke();
-      });
-      phase += 0.016;
-      requestAnimationFrame(draw);
+      }
+      for (let j = 1; j < rows; j++) {
+        const y = (h / rows) * j + pointerY * 0.25;
+        ctx.beginPath();
+        ctx.moveTo(0, y);
+        ctx.lineTo(w, y);
+        ctx.stroke();
+      }
+
+      // Sunflower spiral constellation anchored on the right side of the hero
+      const cx = w * 0.78 + pointerX * 0.6;
+      const cy = h * 0.52 + pointerY * 0.6;
+      const maxR = Math.min(w, h) * 0.48;
+      const count = 144;
+
+      // Concentric sacred rings
+      for (let ring = 1; ring <= 3; ring++) {
+        ctx.beginPath();
+        ctx.arc(cx, cy, (maxR / 3) * ring, 0, Math.PI * 2);
+        ctx.strokeStyle = ring === 2 ? "rgba(234, 185, 91, 0.13)" : "rgba(96, 152, 232, 0.11)";
+        ctx.lineWidth = 1;
+        ctx.stroke();
+      }
+
+      const pts = [];
+      for (let n = 1; n <= count; n++) {
+        const r = Math.sqrt(n / count) * maxR;
+        const theta = n * GOLDEN_ANGLE + tick * 0.12;
+        const x = cx + Math.cos(theta) * r;
+        const y = cy + Math.sin(theta) * r;
+        pts.push({ x, y, n });
+      }
+
+      // Faint geometric chords
+      ctx.beginPath();
+      for (let i = 0; i < pts.length - 13; i += 2) {
+        const a = pts[i];
+        const b = pts[i + 13];
+        ctx.moveTo(a.x, a.y);
+        ctx.lineTo(b.x, b.y);
+      }
+      ctx.strokeStyle = "rgba(234, 185, 91, 0.085)";
+      ctx.lineWidth = 0.85;
+      ctx.stroke();
+
+      // Luminous spiral nodes (gold, lapis, and occasional verdigris)
+      for (let i = 0; i < pts.length; i++) {
+        const p = pts[i];
+        const pulse = 0.65 + 0.35 * Math.sin(tick * 1.4 + p.n * 0.25);
+        const radius = i % 8 === 0 ? 2.6 : 1.55;
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, radius, 0, Math.PI * 2);
+        if (i % 13 === 0) {
+          ctx.fillStyle = `rgba(126, 227, 188, ${0.42 * pulse})`;
+        } else if (i % 3 === 0) {
+          ctx.fillStyle = `rgba(234, 185, 91, ${0.65 * pulse})`;
+        } else {
+          ctx.fillStyle = `rgba(120, 175, 255, ${0.42 * pulse})`;
+        }
+        ctx.fill();
+      }
+
+      if (!prefersReducedMotion) {
+        tick += 0.008;
+        requestAnimationFrame(render);
+      }
     };
-    requestAnimationFrame(draw);
+
+    render();
   }
 })();
