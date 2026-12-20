@@ -1130,3 +1130,87 @@ h3 {
   font-size: 0.94rem;
   color: var(--text-secondary);
 }
+
+/* Head-to-Head Benchmarks (December 20, 2026) */
+.bench-block {
+  padding: 1.9rem 1.75rem;
+  margin-bottom: 1.75rem;
+  border-radius: var(--radius-lg);
+  background: var(--bg-card-strong);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-card);
+}
+
+.bench-block h3 {
+  margin: 0 0 0.75rem;
+  color: var(--gold-text);
+}
+
+.bench-block p {
+  color: var(--text-secondary);
+}
+
+.bench-table-wrap {
+  overflow-x: auto;
+  margin: 1.1rem 0;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-cyan);
+  background: rgba(4, 7, 20, 0.55);
+}
+
+.bench-table-wrap:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 2px;
+}
+
+.bench-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.98rem;
+  color: var(--text-primary);
+}
+
+.bench-table caption {
+  caption-side: top;
+  text-align: left;
+  padding: 0.85rem 1rem 0.4rem;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+  color: var(--cyan-text);
+}
+
+.bench-table th,
+.bench-table td {
+  padding: 0.8rem 1rem;
+  text-align: left;
+  vertical-align: top;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.bench-table thead th {
+  color: var(--gold-text);
+  font-size: 0.88rem;
+  letter-spacing: 0.03em;
+  background: rgba(12, 24, 61, 0.85);
+}
+
+.bench-table tbody th {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.bench-note {
+  margin: 0;
+  font-size: 0.96rem;
+}
+
+@media (max-width: 760px) {
+  .bench-block {
+    padding: 1.4rem 1.1rem;
+  }
+}
+
+.bench-table {
+  min-width: 620px;
+}
