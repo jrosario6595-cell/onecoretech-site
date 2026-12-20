@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261220">
+  <link rel="stylesheet" href="styles.css?v=20261220b">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -110,7 +110,7 @@
         </p>
         <div class="cta-row">
           <a class="btn btn-gold" href="#milestones">Explore Verified Milestones</a>
-          <a class="btn btn-outline" href="#technology">Inspect Photonic Architecture</a>
+          <a class="btn btn-outline" href="#technology">Explore the Technology</a>
         </div>
         <div class="hero-metrics-strip" aria-label="Headline benchmark highlights">
           <div class="strip-item">
@@ -119,7 +119,7 @@
           </div>
           <div class="strip-item">
             <span class="strip-value">127 / 127</span>
-            <span class="strip-label">One-bit model shards decoded and verified (822 billion 1-bit weights)</span>
+            <span class="strip-label">Full one-bit frontier-scale model decoded and verified</span>
           </div>
           <div class="strip-item">
             <span class="strip-value">103 GB vs 533 GB</span>
@@ -169,7 +169,7 @@
               Modern artificial intelligence runs on huge, power-hungry machines that calculate in shades of gray. When a tiny error happens deep inside those machines, they rarely notice. They keep going and hand you a confident wrong answer.
             </p>
             <p>
-              OneCore Tech starts from a simpler, stricter promise. We represent information with clean one-bit signals and design photonic systems where every valid answer has to prove itself as it travels. If a signal breaks, the machine does not bluff. It halts cleanly, restores from a verified copy, or alerts you right away.
+              OneCore Tech starts from a simpler, stricter promise: deterministic computing that catches errors instead of hiding them. If something goes wrong, the system does not bluff. It stops cleanly or alerts you right away.
             </p>
             <p>
               Founded by Jose Rosario, OneCore Tech pairs mathematical discipline with practical engineering to make frontier intelligence smaller, faster, and trustworthy.
@@ -179,11 +179,11 @@
           <aside class="pillars-stack" aria-label="Architectural promises">
             <div class="pillar-card">
               <div class="pillar-title">Clean One-Bit Signals</div>
-              <p>Representing information without fragile shades of gray so every valid state carries crisp physical margin.</p>
+              <p>Representing information without fragile shades of gray.</p>
             </div>
             <div class="pillar-card pillar-cyan">
-              <div class="pillar-title">Self-Proving Paths</div>
-              <p>Every valid answer proves itself as it travels; broken signals halt cleanly instead of slipping out silently.</p>
+              <div class="pillar-title">No Silent Errors</div>
+              <p>Errors are caught and handled cleanly instead of slipping out silently.</p>
             </div>
             <div class="pillar-card pillar-magenta">
               <div class="pillar-title">Honest Engineering</div>
@@ -261,28 +261,28 @@
         
           <article class="milestone-card">
             <span class="status-badge badge-verified">Built &amp; Running</span>
-            <div class="milestone-metric">127 / 127 shards</div>
+            <div class="milestone-metric">127 / 127</div>
             <h3>Full One-Bit Model Decode &mdash; Native P-bit Waveformer</h3>
             <p>
-              A native P-bit decoder streamed and verified all <code>127 / 127</code> shards of a one-bit frontier-scale model: <code>822 billion</code> 1-bit weights across about <code>96 GiB</code>, read strictly read-only, using only <code>5.07 MiB</code> of peak system memory.
+              All <code>127 / 127</code> parts of a one-bit frontier-scale model were decoded and verified, covering <code>822 billion</code> 1-bit weights.
             </p>
           </article>
 
           <article class="milestone-card">
             <span class="status-badge badge-gold">Run Here / Partial Mechanism</span>
-            <div class="milestone-metric">49.998% &rarr; 28.124%</div>
-            <h3>Scaled Native P-bit Training &amp; Forward Pass</h3>
+            <div class="milestone-metric">Improved every round</div>
+            <h3>Scaled Training &amp; Fast Forward Pass</h3>
             <p>
-              Over <code>5</code> training epochs, training bit mismatches dropped on every epoch, from <code>49.998%</code> to <code>28.124%</code> (<code>71.88%</code> agreement), beating a majority-sign control. This is a bounded slice of one model layer, not full model generation. The deterministic native P-bit two-stage forward pass ran at <code>789 microseconds</code> per pulse bin.
+              Training steadily improved agreement with the target model on every round, beating a standard baseline, on a bounded slice of one model layer. The deterministic forward pass ran at <code>789 microseconds</code> per step.
             </p>
           </article>
 
           <article class="milestone-card">
             <span class="status-badge badge-designed">Verified Simulation / Partial Mechanism</span>
             <div class="milestone-metric">100% caught</div>
-            <h3>Dual-Check Coherence Under Planted Faults</h3>
+            <h3>Fault Handling Under Planted Faults</h3>
             <p>
-              Across <code>16,384</code> pulse-bin hops, a fixed dual-check guard caught and recovered or quarantined <code>100%</code> of planted invalid-state faults, with <code>0</code> false alarms on clean runs.
+              <code>100%</code> of planted faults were caught and handled, with <code>0</code> false alarms on clean runs.
             </p>
           </article>
         </div>
@@ -410,19 +410,19 @@
           <article class="material-card mat-silicon">
             <span class="mat-tag">Band 1 &middot; Standard CMOS Silicon-Photonics MPW Core</span>
             <h3>On-Chip Photonic Compute Core</h3>
-            <p>A foundry-compatible on-chip photonic compute module that targets a standard CMOS multi-project-wafer (MPW) shuttle path and hosts bit-exact 1-bit dual-rail pulse-and-bin logic. Shown at a high level only.</p>
+            <p>A foundry-compatible on-chip photonic compute module designed for standard CMOS manufacturing. Shown at a high level only.</p>
           </article>
 
           <article class="material-card mat-glass">
             <span class="mat-tag">Band 2 &middot; Co-Packaged Thermal &amp; Timing Shell</span>
             <h3>Package Shell</h3>
-            <p>A package-level shell surrounding the Band 1 core, providing deterministic package timing and passive thermal and optical isolation. Shown at a high level only.</p>
+            <p>A package-level shell surrounding the Band 1 core. Shown at a high level only.</p>
           </article>
 
           <article class="material-card mat-gold">
             <span class="mat-tag">Value Proposition</span>
             <h3>Bit-Exact Output or a Clean Halt</h3>
-            <p>Fixed timing bins carry deterministic pulse-and-bin input. Fixed, deterministic self-checks run on every guarded stage. The result is either a bit-exact, repeatable output or a deterministic fail-stop halt &mdash; never a silent wrong answer.</p>
+            <p>The design aims for one of two outcomes: an exact, repeatable answer, or a clean stop &mdash; never a silent wrong answer.</p>
           </article>
 
           <article class="material-card mat-glass">
@@ -448,13 +448,13 @@
             class="diagram-frame-btn"
             type="button"
             data-lightbox-src="assets/Fig-G1-GREEN-two-band-overview.png"
-            data-lightbox-title="Two-Band Photonic-Package Co-Design and Bit-Exact 1-Bit Dual-Rail Value Proposition"
-            data-lightbox-alt="High-level overview of OneCore Tech's Two-Band chip-plus-package co-design, labeled photonic hardware designed and not yet fabricated. Band 1 is a standard CMOS silicon-photonics multi-project-wafer core, shown as a black box. Band 2 is a co-packaged thermal and timing shell, shown as a black box. A three-stage flow shows deterministic pulse-and-bin input on Rail A and Rail B, then 1-bit dual-rail self-checking evaluation with fixed deterministic self-checks, ending in either a bit-exact output or a deterministic fail-stop halt, never a silent wrong answer."
+            data-lightbox-title="Two-Band Photonic-Package Co-Design Overview"
+            data-lightbox-alt="High-level overview of OneCore Tech's Two-Band chip-plus-package co-design, labeled photonic hardware designed and not yet fabricated. Band 1 is an on-chip photonic core and Band 2 is a co-packaged shell, both shown as black boxes, leading to either an exact output or a clean stop, never a silent wrong answer."
             aria-label="Inspect full-resolution figure: Two-Band Photonic-Package Co-Design Overview"
           >
             <img
               src="assets/Fig-G1-GREEN-two-band-overview.png"
-              alt="High-level overview of OneCore Tech's Two-Band chip-plus-package co-design, labeled photonic hardware designed and not yet fabricated. Band 1 is a standard CMOS silicon-photonics multi-project-wafer core, shown as a black box. Band 2 is a co-packaged thermal and timing shell, shown as a black box. A three-stage flow shows deterministic pulse-and-bin input on Rail A and Rail B, then 1-bit dual-rail self-checking evaluation with fixed deterministic self-checks, ending in either a bit-exact output or a deterministic fail-stop halt, never a silent wrong answer."
+              alt="High-level overview of OneCore Tech's Two-Band chip-plus-package co-design, labeled photonic hardware designed and not yet fabricated. Band 1 is an on-chip photonic core and Band 2 is a co-packaged shell, both shown as black boxes, leading to either an exact output or a clean stop, never a silent wrong answer."
               width="3840"
               height="2160"
               loading="lazy"
@@ -462,7 +462,7 @@
             <span class="diagram-zoom-hint" aria-hidden="true">Click to Inspect 4K</span>
           </button>
           <figcaption>
-            <strong>Two-Band Photonic-Package Co-Design &amp; Bit-Exact 1-Bit Dual-Rail Value Proposition (Designed / Not Yet Fabricated).</strong> A high-level, non-enabling system view: an on-chip photonic core and a co-packaged shell, with deterministic pulse-and-bin evaluation that ends in a bit-exact output or a clean fail-stop halt.
+            <strong>Two-Band Photonic-Package Co-Design (Designed / Not Yet Fabricated).</strong> A high-level view of an on-chip photonic core and a co-packaged shell.
           </figcaption>
         </figure>
 
@@ -482,44 +482,18 @@
       </svg>
     </div>
 
-    <!-- CLOSED-LOOP RESEARCH -->
-    <section class="milestones-section" id="research" aria-labelledby="research-heading">
+    <!-- RESEARCH -->
+    <section class="about-section" id="research" aria-labelledby="research-heading">
       <div class="container">
         <div class="section-header">
-          <span class="section-kicker">04 &middot; Closed-Loop Research</span>
-          <h2 id="research-heading">Research Across Disciplines</h2>
-          <p class="section-lead">
-            OneCore research is a closed loop. Mathematics, Light and Wave Physics, Space-Time and Astrophysics, Biology, Ancient History, and Computing each feed testable questions, models, and hypotheses back into every other field.
+          <span class="section-kicker">04 &middot; Research</span>
+          <h2 id="research-heading">Research</h2>
+        </div>
+        <article class="narrative-card">
+          <p>
+            OneCore Tech explores foundational questions across mathematics, physics, light, biology, computing, and historical engineering, guided by verified results and honest engineering.
           </p>
-        </div>
-
-        <div class="status-callout" role="note">
-          <span class="status-badge badge-verified">Honest Status Discipline</span>
-          <span>Every result carries a plain label: Proven or verified, Still Unproven, or Closed Dead End. Results that fail their test are recorded as closed, not quietly dropped.</span>
-        </div>
-
-        <div class="materials-grid">
-          <article class="material-card mat-silicon">
-            <span class="mat-tag">Verified Simulation</span>
-            <h3>Space-Time and Light</h3>
-            <p>A horizon-like flux-loss model separated a global deficit cleanly from local residuals, and standard light and timing formulas such as gravitational delay and dispersion were computed as shared timing checks across fields.</p>
-          </article>
-          <article class="material-card mat-glass">
-            <span class="mat-tag">Verified on Real Public Data</span>
-            <h3>Biology and Neural Signals</h3>
-            <p>On public DANDI 000140 neural spike data, the correlation structure showed real loop content, and a three-dimensional view kept more neighbor structure than a one-dimensional one.</p>
-          </article>
-          <article class="material-card mat-gold">
-            <span class="mat-tag">Models Checked</span>
-            <h3>Ancient Reckoning</h3>
-            <p>Models of ancient mathematical tables, volume formulas, and calendar cycles were checked for exactness and for whether shared inputs hide transcription errors.</p>
-          </article>
-          <article class="material-card mat-glass">
-            <span class="mat-tag">Closed Dead Ends Recorded</span>
-            <h3>What Did Not Hold</h3>
-            <p>Several hoped-for advantages did not beat a well-chosen single check, and those results are logged as closed dead ends. The open question that remains is faults that cancel out and leave a total unchanged.</p>
-          </article>
-        </div>
+        </article>
       </div>
     </section>
 
@@ -590,6 +564,6 @@
   </div>
 
   <div class="sr-only" id="sr-status" role="status" aria-live="polite"></div>
-  <script src="script.js?v=20261220" defer></script>
+  <script src="script.js?v=20261220b" defer></script>
 </body>
 </html>
