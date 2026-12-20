@@ -13,7 +13,7 @@
   <rect width="1920" height="1080" fill="url(#bg)"/>
   <rect x="0" y="0" width="1920" height="8" fill="#0f172a"/>
 
-  <text x="60" y="62" font-size="22" font-weight="700" fill="#0f766e" letter-spacing="2">ONECORE TECH  ·  TIER 1 GREEN</text>
+  <text x="60" y="62" font-size="22" font-weight="700" fill="#0f766e" letter-spacing="2">ONECORE TECH  ·  ONECORETECH.CO</text>
   <text x="60" y="112" font-size="40" font-weight="700" fill="#0f172a">Fig. G2 — Verified Commodity-Silicon Benchmarks</text>
   <text x="60" y="160" font-size="40" font-weight="700" fill="#0f172a">&amp; Foundry Validation Path</text>
   <rect x="1110" y="40" width="750" height="64" rx="32" fill="url(#badge)"/>
@@ -123,7 +123,5 @@
   <text x="1575" y="976" font-size="16" font-weight="700" fill="#b45309" text-anchor="middle">PHOTONIC HARDWARE: DESIGNED / NOT YET FABRICATED</text>
 
   <!-- Footer -->
-  <rect x="60" y="1028" width="760" height="38" rx="8" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.5"/>
-  <text x="440" y="1054" font-size="17" font-weight="700" fill="#334155" text-anchor="middle" letter-spacing="1">PRE-FILING PUBLIC / GREEN TIER ONLY (NON-CONFIDENTIAL RFI SAFE)</text>
-  <text x="1860" y="1054" font-size="17" fill="#475569" text-anchor="end">OneCore Tech  ·  December 20, 2026</text>
+  <text x="1860" y="1054" font-size="17" fill="#475569" text-anchor="end">ONECORE TECH · onecoretech.co · December 20, 2026</text>
 </svg>

@@ -20,8 +20,8 @@
   <rect x="0" y="0" width="1920" height="8" fill="#0f172a"/>
 
   <!-- Header -->
-  <text x="60" y="62" font-size="22" font-weight="700" fill="#0f766e" letter-spacing="2">ONECORE TECH  ·  TIER 1 GREEN</text>
-  <text x="60" y="112" font-size="36" font-weight="700" fill="#0f172a">Fig. G1 — Pre-Filing Public Overview</text>
+  <text x="60" y="62" font-size="22" font-weight="700" fill="#0f766e" letter-spacing="2">ONECORE TECH  ·  ONECORETECH.CO</text>
+  <text x="60" y="112" font-size="36" font-weight="700" fill="#0f172a">Fig. G1 — Public Overview</text>
   <text x="60" y="164" font-size="33" font-weight="700" fill="#0f172a">Two-Band Photonic-Package Co-Design &amp; Deterministic Computing Overview</text>
   <rect x="1110" y="40" width="750" height="64" rx="32" fill="url(#badge)"/>
   <text x="1485" y="80" font-size="21" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="0.5">PHOTONIC HARDWARE: DESIGNED / NOT YET FABRICATED</text>
@@ -42,7 +42,7 @@
   <text x="128" y="396" font-size="20" fill="#1e293b">• Targets a standard CMOS MPW shuttle path</text>
   <text x="128" y="432" font-size="20" fill="#1e293b">• Hosts deterministic, fault-checked computing</text>
   <text x="128" y="468" font-size="20" fill="#1e293b">• Shown as a black box: layer geometries and materials</text>
-  <text x="150" y="496" font-size="20" fill="#1e293b">not disclosed at this tier</text>
+  <text x="150" y="496" font-size="20" fill="#1e293b">not shown in this overview</text>
   <rect x="128" y="524" width="520" height="46" rx="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
   <text x="388" y="554" font-size="19" font-weight="700" fill="#1d4ed8" text-anchor="middle">DESIGNED / NOT YET FABRICATED</text>
   <!-- chip icon -->
@@ -74,7 +74,7 @@
   <text x="1048" y="396" font-size="20" fill="#1e293b">• Supports the Band 1 core</text>
   <text x="1048" y="432" font-size="20" fill="#1e293b">• Protects the Band 1 core</text>
   <text x="1048" y="468" font-size="20" fill="#1e293b">• Shown as a black box: package part details</text>
-  <text x="1070" y="496" font-size="20" fill="#1e293b">not disclosed at this tier</text>
+  <text x="1070" y="496" font-size="20" fill="#1e293b">not shown in this overview</text>
   <rect x="1048" y="524" width="520" height="46" rx="10" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
   <text x="1308" y="554" font-size="19" font-weight="700" fill="#0f766e" text-anchor="middle">DESIGNED / NOT YET FABRICATED</text>
   <g transform="translate(1620,370)">
@@ -128,7 +128,5 @@
 
   <!-- Footer -->
   <line x1="60" y1="996" x2="1860" y2="996" stroke="#cbd5e1" stroke-width="2"/>
-  <rect x="60" y="1014" width="760" height="42" rx="8" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.5"/>
-  <text x="440" y="1042" font-size="18" font-weight="700" fill="#334155" text-anchor="middle" letter-spacing="1">PRE-FILING PUBLIC / GREEN TIER ONLY (NON-CONFIDENTIAL RFI SAFE)</text>
-  <text x="1860" y="1042" font-size="17" fill="#475569" text-anchor="end">OneCore Tech  ·  December 20, 2026</text>
+  <text x="1860" y="1042" font-size="17" fill="#475569" text-anchor="end">ONECORE TECH · onecoretech.co · December 20, 2026</text>
 </svg>
