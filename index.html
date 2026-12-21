@@ -404,6 +404,39 @@
           <p class="bench-note">
             Per-block unit-counter batching plus CPU register allocation dropped native P-bit from <code>472.7 ms</code> to <code>277.1 ms</code>: <code>1.71&times;</code> faster than the baseline, <code>41.4%</code> less time, and a compiled binary <code>34.2%</code> smaller. The gap to C narrowed from <code>2.64&times;</code> to <code>1.55&times;</code>. C is still ahead on this loop; closing the rest of the gap is the next step.
           </p>
+          <div class="bench-table-wrap" tabindex="0" role="region" aria-labelledby="bench-cpu-followup-caption">
+            <table class="bench-table" aria-labelledby="bench-cpu-heading">
+              <caption id="bench-cpu-followup-caption">December 21, 2026 follow-up: native P-bit CPU candidate build against C and D on the same 100-million-step integer loop, bit-exact and unit-exact</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Machine</th>
+                  <th scope="col">Native P-bit CPU, candidate build</th>
+                  <th scope="col">C (<code>gcc -O2</code>)</th>
+                  <th scope="col">D (<code>ldc2 -O3</code>)</th>
+                  <th scope="col">Prior native P-bit baseline</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">15 W Lenovo, Intel Core i3-N305</th>
+                  <td><code>51.87 ms</code></td>
+                  <td><code>178.83 ms</code><br><code>3.45&times;</code> faster</td>
+                  <td>&mdash;</td>
+                  <td><code>281.66 ms</code><br><code>5.43&times;</code> faster</td>
+                </tr>
+                <tr>
+                  <th scope="row">Second machine, Intel Xeon</th>
+                  <td><code>34.02 ms</code></td>
+                  <td><code>126.05 ms</code><br><code>3.70&times;</code> faster</td>
+                  <td><code>125.97 ms</code><br><code>3.70&times;</code> faster</td>
+                  <td><code>210.18 ms</code><br><code>6.18&times;</code> faster</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="bench-note">
+            Follow-up measured December 21, 2026. On the same 100-million-step integer loop, a native P-bit CPU candidate build ran in <code>51.87 ms</code> on the 15 W Lenovo Core i3-N305: <code>3.45&times;</code> faster than C and <code>5.43&times;</code> faster than the prior native P-bit baseline. On a second machine, an Intel Xeon processor, it ran in <code>34.02 ms</code>: <code>3.70&times;</code> faster than both D and C, and <code>6.18&times;</code> faster than the prior native P-bit baseline. Output was bit-exact and unit-exact. This candidate build is not yet merged into the production compiler.
+          </p>
         </div>
 
         <div class="bench-block">
