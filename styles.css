@@ -137,15 +137,41 @@ body {
   border-radius: 50%;
   display: grid;
   place-items: center;
-  background: radial-gradient(circle at 30% 30%, rgba(0, 229, 255, 0.25), rgba(12, 24, 61, 0.95));
-  border: 1px solid var(--border-gold);
-  box-shadow: 0 0 22px rgba(245, 176, 65, 0.24);
   flex-shrink: 0;
 }
 
-.brand-emblem svg {
-  width: 26px;
-  height: 26px;
+.brand-emblem img {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: block;
+  filter: drop-shadow(0 0 10px rgba(245, 176, 65, 0.35));
+}
+
+/* Hero main logo */
+.hero-logo {
+  display: block;
+  width: clamp(180px, 30vw, 340px);
+  height: auto;
+  aspect-ratio: 1 / 1;
+  margin: 0 auto 1.75rem;
+  border-radius: 50%;
+  filter: drop-shadow(0 0 36px rgba(0, 229, 255, 0.28)) drop-shadow(0 0 60px rgba(168, 85, 247, 0.2));
+}
+
+/* Footer logo */
+.footer-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.footer-logo {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: block;
+  flex-shrink: 0;
 }
 
 .brand-name {
