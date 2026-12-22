@@ -154,9 +154,21 @@ body {
   width: clamp(180px, 30vw, 340px);
   height: auto;
   aspect-ratio: 1 / 1;
-  margin: 0 auto 1.75rem;
+  margin: 0 auto 0.9rem;
   border-radius: 50%;
   filter: drop-shadow(0 0 36px rgba(0, 229, 255, 0.28)) drop-shadow(0 0 60px rgba(168, 85, 247, 0.2));
+}
+
+/* Name directly under the hero logo */
+.hero-logo-name {
+  margin: 0 auto 1.6rem;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.9rem, 4.6vw, 3rem);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--text-primary);
+  text-shadow: 0 0 22px rgba(245, 176, 65, 0.35);
 }
 
 /* Footer logo */
