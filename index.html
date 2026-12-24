@@ -131,7 +131,7 @@
           </div>
           <div class="strip-item">
             <span class="strip-value">127 / 127</span>
-            <span class="strip-label">Full one-bit frontier-scale model decoded and verified</span>
+            <span class="strip-label">One-bit sign packs verified: plus-and-minus sign bits only</span>
           </div>
           <div class="strip-item">
             <span class="strip-value">3840 &times; 2160</span>
@@ -143,7 +143,7 @@
           </div>
           <div class="strip-item">
             <span class="strip-value">103 GB vs 533 GB</span>
-            <span class="strip-label">One-Bit Muse vs four-bit footprint</span>
+            <span class="strip-label">127 one-bit sign packs vs four-bit model footprint</span>
           </div>
         </div>
       </div>
@@ -276,20 +276,20 @@
           </article>
 
           <article class="milestone-card">
-            <span class="status-badge badge-designed">One-Bit Muse</span>
+            <span class="status-badge badge-designed">One-Bit Sign Layer</span>
             <div class="milestone-metric">103 GB vs 533 GB</div>
-            <h3>Five-Times Smaller Frontier Scale — One-Bit Muse</h3>
+            <h3>127 One-Bit Sign Packs &mdash; 103 GB vs 533 GB</h3>
             <p>
-              <code>103 gigabytes</code> in one-bit form compared to <code>533 gigabytes</code> in four-bit form, pointing toward frontier-scale models without warehouse-sized clusters.
+              My <code>127</code> one-bit sign packs total <code>103 gigabytes</code>, compared with <code>533 gigabytes</code> for the four-bit model. The packs hold plus-and-minus sign bits only, not the model's scale strengths.
             </p>
           </article>
         
           <article class="milestone-card">
             <span class="status-badge badge-verified">Built &amp; Running</span>
             <div class="milestone-metric">127 / 127</div>
-            <h3>Full One-Bit Model Decode &mdash; Native P-bit Waveformer</h3>
+            <h3>One-Bit Sign Layer &mdash; 127 / 127 Sign Packs</h3>
             <p>
-              All <code>127 / 127</code> parts of a one-bit frontier-scale model were decoded and verified, covering <code>822 billion</code> 1-bit weights.
+              I verified all <code>127 / 127</code> one-bit sign packs. They hold the plus-and-minus sign bits for <code>822 billion</code> connections. They do not hold per-row scale strengths, and the 360 scale pieces did not survive. The active research path forward is an attention proxy built from cross-row sign agreement: matching sign patterns are treated as a similarity proxy for attention weights, gated with a fixed or learned temperature, using only what is already on disk.
             </p>
           </article>
 
@@ -849,7 +849,7 @@
               <li>Fault-checked 64-bit execution: 1,482 of 1,482 planted single faults caught, 0 silent.</li>
               <li>Native 4K rendering at 3840 &times; 2160, and lossless video encoding and decoding with 50 of 50 frames byte for byte.</li>
               <li>Image filter engine, and fluid, particle and robot-leg simulations with checked results.</li>
-              <li>Full one-bit model decode: 127 of 127 parts, 822 billion 1-bit weights.</li>
+              <li>One-bit sign layer: 127 of 127 sign packs, holding the plus-and-minus sign bits for 822 billion connections. No per-row scale strengths and no 360 scale pieces surviving.</li>
             </ul>
           </article>
 
@@ -950,7 +950,7 @@
             <span class="status-badge badge-verified">Verified Result &middot; Proof Without Methods</span>
             <h3>From Prototype to Native Digital Neurons</h3>
             <p>
-              Running tokens was strictly a prototype phase to prove a model could run on bits. Now that it is proven, with OneCore&rsquo;s light model passing its cognitive property gates &mdash; noetic, novel, heuristic, reasoning, and recall &mdash; with zero loss, OneCore does not need to keep translating tokens into neurons: the path forward is building directly from Waveformer and training digital neurons natively.
+              Running tokens was strictly a prototype phase to prove a model could run on bits. What I have verified on disk is the one-bit sign layer: 127 sign packs holding the plus-and-minus sign bits for 822 billion connections, with no per-row scale strengths and no 360 scale pieces surviving. The path forward is building directly from Waveformer and training digital neurons natively, with cross-row sign agreement under study as an attention proxy.
             </p>
           </article>
         </div>
