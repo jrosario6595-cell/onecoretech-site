@@ -1394,3 +1394,10 @@ h3 {
   font-size: 1.02rem;
   letter-spacing: 0.01em;
 }
+
+/* Dec 24 2026: scope note under the one-bit sign-layer proofs */
+.parts-scope-note {
+  border-left: 3px solid var(--border-gold, #FFD57A);
+  padding-left: 0.75rem;
+  font-size: 0.95rem;
+}

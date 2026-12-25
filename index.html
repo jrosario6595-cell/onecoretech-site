@@ -19,7 +19,7 @@
   <meta property="og:image" content="https://onecoretech.co/assets/onecore-logo.png?v=20261222">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:image" content="https://onecoretech.co/assets/onecore-logo.png?v=20261222">
-  <link rel="stylesheet" href="styles.css?v=20261223a">
+  <link rel="stylesheet" href="styles.css?v=20261224a">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -282,6 +282,9 @@
             <p>
               My <code>127</code> one-bit sign packs total <code>103 gigabytes</code>, compared with <code>533 gigabytes</code> for the four-bit model. The packs hold plus-and-minus sign bits only, not the model's scale strengths.
             </p>
+            <p class="sign-layer-note parts-scope-note">
+              These proofs and measurements cover only the parts and layers I actually obtained and verified, not a full weights download.
+            </p>
           </article>
         
           <article class="milestone-card">
@@ -289,10 +292,10 @@
             <div class="milestone-metric">127 / 127</div>
             <h3>One-Bit Sign Layer &mdash; 127 / 127 Sign Packs</h3>
             <p>
-              I verified all <code>127 / 127</code> one-bit sign packs. They hold the plus-and-minus sign bits for <code>822 billion</code> connections. They do not hold per-row scale strengths, and the 360 scale pieces did not survive. The active research path forward is an attention proxy built from cross-row sign agreement: matching sign patterns are treated as a similarity proxy for attention weights, gated with a fixed or learned temperature, using only what is already on disk.
+              I verified all <code>127 / 127</code> one-bit sign packs. They hold the plus-and-minus sign bits for <code>822 billion</code> connections. They do not hold per-row scale strengths, and the 360 scale pieces did not survive.
             </p>
-            <p class="sign-layer-note">
-              Taking a 533 GB model down to 1-bit sign bits on a half-cell architecture and still pulling 14.1% error reduction on the chooser and 21.6% on the output (14% to 21.6%) from cross-row sign comparison alone.
+            <p class="sign-layer-note parts-scope-note">
+              These proofs and measurements cover only the parts and layers I actually obtained and verified, not a full weights download.
             </p>
           </article>
 
@@ -345,7 +348,7 @@
             <span class="diagram-zoom-hint" aria-hidden="true">Click to Inspect 4K</span>
           </button>
           <figcaption>
-            <strong>Verified Commodity-Silicon Benchmarks &amp; Foundry Validation Path.</strong> Software results measured on conventional commodity silicon, kept strictly separate from the photonic hardware roadmap. Photonic hardware is designed and not yet fabricated.
+            <strong>Verified Commodity-Silicon Benchmarks &amp; Foundry Validation Path.</strong> Software results measured on conventional commodity silicon, kept strictly separate from the photonic hardware roadmap. Photonic hardware is designed and not yet fabricated. The one-bit model footprint shown in panel C covers only the parts and layers I actually obtained and verified, not a full weights download.
           </figcaption>
         </figure>
       </div>
@@ -852,7 +855,7 @@
               <li>Fault-checked 64-bit execution: 1,482 of 1,482 planted single faults caught, 0 silent.</li>
               <li>Native 4K rendering at 3840 &times; 2160, and lossless video encoding and decoding with 50 of 50 frames byte for byte.</li>
               <li>Image filter engine, and fluid, particle and robot-leg simulations with checked results.</li>
-              <li>One-bit sign layer: 127 of 127 sign packs, holding the plus-and-minus sign bits for 822 billion connections. No per-row scale strengths and no 360 scale pieces surviving.</li>
+              <li>One-bit sign layer: 127 of 127 sign packs, holding the plus-and-minus sign bits for 822 billion connections. No per-row scale strengths and no 360 scale pieces surviving. These measurements cover only the parts and layers I actually obtained and verified, not a full weights download.</li>
             </ul>
           </article>
 
@@ -953,7 +956,7 @@
             <span class="status-badge badge-verified">Verified Result &middot; Proof Without Methods</span>
             <h3>From Prototype to Native Digital Neurons</h3>
             <p>
-              Running tokens was strictly a prototype phase to prove a model could run on bits. What I have verified on disk is the one-bit sign layer: 127 sign packs holding the plus-and-minus sign bits for 822 billion connections, with no per-row scale strengths and no 360 scale pieces surviving. The path forward is building directly from Waveformer and training digital neurons natively, with cross-row sign agreement under study as an attention proxy.
+              Running tokens was strictly a prototype phase to prove a model could run on bits. What I have verified on disk is the one-bit sign layer: 127 sign packs holding the plus-and-minus sign bits for 822 billion connections, with no per-row scale strengths and no 360 scale pieces surviving. The path forward is building directly from Waveformer and training digital neurons natively. These proofs and measurements cover only the parts and layers I actually obtained and verified, not a full weights download.
             </p>
           </article>
         </div>
