@@ -34,7 +34,7 @@
   <rect x="116" y="360" width="350" height="130" rx="10" fill="#ffffff" stroke="#047857" stroke-width="2"/>
   <text x="291" y="414" font-size="40" font-weight="700" fill="#047857" text-anchor="middle">3,800 / 3,800</text>
   <text x="291" y="446" font-size="18" fill="#1e293b" text-anchor="middle">planted faults caught (100%)</text>
-  <text x="291" y="472" font-size="16" fill="#475569" text-anchor="middle">verified test results</text>
+  <text x="291" y="472" font-size="16" fill="#475569" text-anchor="middle">on the thirteen-step damage-pattern test</text>
 
   <rect x="484" y="360" width="350" height="130" rx="10" fill="#ffffff" stroke="#047857" stroke-width="2"/>
   <text x="659" y="414" font-size="40" font-weight="700" fill="#047857" text-anchor="middle">0</text>
@@ -71,14 +71,14 @@
 
   <!-- Benchmark C: compression -->
   <rect x="90" y="788" width="1140" height="200" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
-  <text x="116" y="826" font-size="23" font-weight="700" fill="#0f172a">C. 1-Bit Model Footprint Compression (One-Bit Muse)</text>
+  <text x="116" y="826" font-size="23" font-weight="700" fill="#0f172a">C. One-Bit Sign Layer Footprint (127 sign packs)</text>
   <text x="116" y="878" font-size="19" font-weight="700" fill="#334155">1-bit</text>
   <rect x="180" y="856" width="154" height="30" rx="4" fill="#0f766e"/>
   <text x="346" y="879" font-size="20" font-weight="700" fill="#0f766e">103 GB</text>
   <text x="116" y="934" font-size="19" font-weight="700" fill="#334155">4-bit</text>
   <rect x="180" y="912" width="700" height="30" rx="4" fill="#94a3b8"/>
   <text x="892" y="935" font-size="20" font-weight="700" fill="#334155">533 GB</text>
-  <text x="116" y="972" font-size="17" fill="#475569">Model memory footprint (bars scaled to 533 GB = 700 px)</text>
+  <text x="116" y="972" font-size="17" fill="#475569">Sign bits only; only the parts obtained and verified</text>
   <rect x="1040" y="850" width="164" height="110" rx="12" fill="#0f172a"/>
   <text x="1122" y="902" font-size="36" font-weight="700" fill="#ffffff" text-anchor="middle">5.17×</text>
   <text x="1122" y="934" font-size="16" fill="#e2e8f0" text-anchor="middle">memory reduction</text>
