@@ -683,7 +683,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
 <div class="section-head">
 <p class="kicker">Measured results</p>
 <h2 id="results-h">Selected proofs and receipts.</h2>
-<p>These twelve tests are early evidence for the infrastructure I am building, including my light processor software. Each has its own scope. My light processor is software, not physical optical hardware. None of these tests measured physical optical hardware, power use, or performance against commercial GPUs.</p>
+<p>These thirteen tests are early evidence for the infrastructure I am building, including my light processor software. Each has its own scope. My light processor is software, not physical optical hardware. None of these tests measured physical optical hardware, power use, or performance against commercial GPUs.</p>
 </div>
 <div class="integer-proof">
 <p class="kicker">Zero-floating-point integer math</p>
@@ -855,9 +855,22 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
 </dl>
 </div>
 </article>
+<article class="card receipt" id="receipt-13">
+<div class="receipt-top"><span>Receipt 13</span><time datetime="2026-12-28">December 28, 2026</time></div>
+<div class="receipt-body">
+<span class="badge sim">Simulation</span>
+<h3>Newer robot controller on x86-64</h3>
+<p class="metric">21,846 / 21,846</p>
+<p>In simulation on an x86-64 processor, my newer controller for a 24-joint humanoid robot matched an independent exact calculation on all 21,846 output values. It issued 5,208 joint commands without breaking a position, speed, or torque limit. In extended tests, it discarded the affected control cycle for all 1,483 injected faults.</p>
+<dl>
+<div><dt>Scope</dt><dd>Tested only on x86-64. The controller uses whole-number math with no fixed-point math and no floating-point instructions, although its angle calculations approximate the underlying functions. A longer test stopped when its numbers grew too large, so continuous operation isn’t guaranteed. Some messages with unexpected values in unused fields were accepted, though they didn’t change the motion in testing. It hasn’t run on the physical robot.</dd></div>
+<div><dt>SHA-256 of the receipt</dt><dd><code>516a4f465a747a9be9dfcbd10739b83fa7adc0c3d91de01e583412b98a22009a</code></dd></div>
+</dl>
+</div>
+</article>
 </div>
 <p class="disclaimer">All reported figures are active research measurements and may change as the stack evolves.</p>
-<p class="more">The checksums for Receipts 01–03 identify recorded test output; the checksums for Receipts 04–12 identify their receipts. These checksums are not an independent certification. Companies can <a href="mailto:jose@onecoretech.co?subject=OneCore%20Tech%20partnership">contact me for more results under a signed agreement</a>.</p>
+<p class="more">The checksums for Receipts 01–03 identify recorded test output; the checksums for Receipts 04–13 identify their receipts. These checksums are not an independent certification. Companies can <a href="mailto:jose@onecoretech.co?subject=OneCore%20Tech%20partnership">contact me for more results under a signed agreement</a>.</p>
 <p class="more">I would like a third-party review of these results under a nondisclosure agreement. If you can provide one, please <a href="mailto:jose@onecoretech.co?subject=Third-party%20review%20under%20NDA">get in touch</a>.</p>
 </div>
 </section>
@@ -972,6 +985,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
 <li>Retrieval of all 415,561 stored entries in a lookup test on a laptop, with no wrong answers when errors were injected.</li>
 <li>Location identified from one image in 29 of 40 simulated cases, with the other 11 declined and no wrong answers.</li>
 <li>Synthetic speech corrected between attempts in a software simulation.</li>
+<li>A newer robot controller tested in simulation on x86-64 only, with all 21,846 output values matching an independent exact calculation.</li>
 <li>The light processor is software, not physical optical hardware. Optical computing research remains in software simulation and design.</li>
 </ul></article>
 <article class="goal"><span class="badge sim">Goals</span><h3>Broader tests and physical hardware</h3>
