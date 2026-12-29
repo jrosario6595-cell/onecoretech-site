@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Receipts 03, 04, 08 and 09: faults planted on purpose, to see whether a wrong result could get out.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<title>Catching faults | OneCore Tech</title>
+<link rel="canonical" href="https://onecoretech.co/catching-faults.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23090C12'/%3E%3Crect x='9' y='5' width='14' height='22' rx='2' fill='none' stroke='%2338BDF8' stroke-width='2'/%3E%3Cpath d='M16 8v16' stroke='%23F59E0B' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="assets/P-SITE-LOGO-180-20261229.png">
+<meta property="og:title" content="Catching faults | OneCore Tech">
+<meta property="og:description" content="Receipts 03, 04, 08 and 09: faults planted on purpose, to see whether a wrong result could get out.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://onecoretech.co/catching-faults.html">
+<meta property="og:image" content="https://onecoretech.co/assets/P-SITE-LOGO-180-20261229.png">
+<link rel="stylesheet" href="assets/P-SITE-STYLE-20261229.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to main content</a>
+<header>
+<div class="wrap nav">
+<a class="brand" aria-label="OneCore Tech home" href="index.html"><img src="assets/P-SITE-LOGO-128-20261229.png" width="56" height="56" alt=""><span><svg class="runes" viewBox="0 0 820 120" role="img" aria-label="OneCore Tech" fill="none" stroke-width="10" stroke-linejoin="miter"><g stroke="var(--gold)"><path transform="translate(8 10)" d="M30 5L57 50L30 95L3 50Z"/><path transform="translate(86 10)" d="M5 100V0M53 100V0M5 20L53 80"/><path transform="translate(162 10)" d="M6 100V0M4 4L46 22M4 42L38 57M4 96L46 78"/></g><g stroke="#7DD3FC"><path transform="translate(230 10)" d="M48 4L7 50L48 96"/><path transform="translate(302 10)" d="M30 5L57 50L30 95L3 50Z"/><path transform="translate(380 10)" d="M6 100V0M4 3L44 26L9 50L48 100"/><path transform="translate(450 10)" d="M6 100V0M4 4L46 22M4 42L38 57M4 96L46 78"/></g><g stroke="#F3F6FA"><path transform="translate(544 10)" d="M28 100V2M3 28L28 3L53 28"/><path transform="translate(618 10)" d="M6 100V0M4 4L46 22M4 42L38 57M4 96L46 78"/><path transform="translate(686 10)" d="M48 4L7 50L48 96"/><path transform="translate(758 10)" d="M5 100V0M49 100V0M5 36L49 64"/></g></svg> <span class="brand-motto">Precise Infrastructure You Can Build On</span></span></a>
+<nav aria-label="Primary"><ul>
+<li><a href="work.html">The work</a></li>
+<li><a href="evidence.html" aria-current="true">Evidence</a></li>
+<li><a href="landscape.html">Landscape</a></li>
+<li><a href="next.html">What’s next</a></li>
+<li><a href="founder.html">Founder</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul></nav>
+</div>
+</header>
+<main id="main" tabindex="-1">
+<div class="page"><div class="wrap"><p class="crumb"><a href="evidence.html">Evidence</a></p>
+<h1>Catching faults</h1>
+<p class="lead">Faults were planted on purpose to see whether a wrong result could get out.</p>
+<p class="scope">Everything here is software, run on conventional computers or in simulation. No optical hardware has been built, and performance was not measured against commercial GPUs.</p>
+<div class="grid2 receipts">
+<article class="card receipt" id="receipt-03">
+<div class="receipt-top"><span>Receipt 03</span><time datetime="2026-12-28">December 28, 2026</time></div>
+<div class="receipt-body">
+<span class="badge sim">Simulation</span>
+<h2>Faults stopped before release</h2>
+<p class="metric">26 / 26</p>
+<p>My light processor software stopped all 26 injected faults before the affected result was released, and every record checked matched its source. The 11 audited programs used no float.</p>
+<dl>
+<div><dt>Where it ran</dt><dd>A cloud computer with simulated memory.</dd></div>
+<div><dt>Limits</dt><dd>A software simulation, not installed. Changes made to a record after release are not caught later.</dd></div>
+</dl>
+<details><summary>SHA-256 of the final output from the 20-cycle default sessions</summary><code>1e1897729439507729b95bad7b505c4664e3299d41ab43150deb2579b08cb162</code></details>
+</div>
+</article>
+<article class="card receipt" id="receipt-04">
+<div class="receipt-top"><span>Receipt 04</span><time datetime="2026-12-25">December 25, 2026</time></div>
+<div class="receipt-body">
+<span class="badge sim">Software</span>
+<h2>Checked 8K pictures</h2>
+<p class="metric">0 wrong pixels</p>
+<p>My light processor software drew 21 full 8K pictures that matched an independent reference. In fault testing, 404,000 injected faults produced 0 wrong pictures.</p>
+<dl>
+<div><dt>Where it ran</dt><dd>A cloud computer with no graphics chip.</dd></div>
+<div><dt>Limits</dt><dd>Synthetic test scenes only. Faults were injected one at a time.</dd></div>
+</dl>
+<details><summary>SHA-256 of the receipt</summary><code>d716fb64c8d827f5d6aaeb53866b0db4c4d9bd5ee9977fe3b01378c64c0e93f4</code></details>
+</div>
+</article>
+<article class="card receipt" id="receipt-08">
+<div class="receipt-top"><span>Receipt 08</span><time datetime="2026-12-25">December 25, 2026</time></div>
+<div class="receipt-body">
+<span class="badge sim">Software</span>
+<h2>Corrupted calculations</h2>
+<p class="metric">0 wrong answers</p>
+<p>My light processor software released no wrong answers in 20,000 deliberately corrupted matrix calculations. With its checks turned off, 3,234 of 10,000 flipped-bit cases came out wrong.</p>
+<dl>
+<div><dt>Where it ran</dt><dd>A laptop’s main processor.</dd></div>
+<div><dt>Limits</dt><dd>Not installed. Each calculation had one injected error. Several errors at once could in principle go unnoticed.</dd></div>
+</dl>
+<details><summary>SHA-256 of the receipt</summary><code>7d89b1dbb77a1d3148cb0d376b18ff0db86935435aafeeae35677be7900d1788</code></details>
+</div>
+</article>
+<article class="card receipt" id="receipt-09">
+<div class="receipt-top"><span>Receipt 09</span><time datetime="2026-12-25">December 25, 2026</time></div>
+<div class="receipt-body">
+<span class="badge sim">Simulation</span>
+<h2>Light Rack simulation</h2>
+<p class="metric">1,204 / 1,204</p>
+<p>All 1,204 test jobs gave correct answers, and 11,668 faults injected one at a time released no wrong answer.</p>
+<dl>
+<div><dt>Where it ran</dt><dd>A cloud computer.</dd></div>
+<div><dt>Limits</dt><dd>A software simulation of an earlier version of the Light Rack software. No physical Light Rack has been built.</dd></div>
+</dl>
+<details><summary>SHA-256 of the receipt</summary><code>a83c6d15b88ad2719079c5df5177ca9faae010cb324d246342cdcee2be42357a</code></details>
+</div>
+</article>
+</div><nav class="pager" aria-label="Evidence pages"><a href="same-answer.html">Previous: Same answer every time</a><a href="robotics.html">Next: Robotics</a></nav></div></div>
+</main>
+<footer><div class="wrap">
+<svg class="ornament" viewBox="0 0 600 36" aria-hidden="true" focusable="false"><g fill="none" stroke="#38BDF8" stroke-width="1"><path d="M0 18H240M360 18H600" opacity=".55"/><path d="M190 18L210 10L230 18L210 26ZM370 18L390 10L410 18L390 26Z" opacity=".7"/><circle cx="300" cy="18" r="15" stroke="#F59E0B"/><path d="M300 2L305 13L316 18L305 23L300 34L295 23L284 18L295 13Z" fill="#F59E0B" stroke="#F59E0B"/><path d="M240 18Q260 0 278 18Q260 36 240 18ZM360 18Q340 0 322 18Q340 36 360 18Z"/></g></svg>
+<div class="footer mt">
+<p class="footer-id"><img src="assets/P-SITE-LOGO-128-20261229.png" width="44" height="44" alt=""><span>© 2026 OneCore Tech · Jose (“Joey”) Rosario</span></p>
+<a href="#top">Back to top</a>
+</div>
+</div></footer>
+</body>
+</html>

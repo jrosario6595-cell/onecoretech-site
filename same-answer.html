@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Receipts 01, 02 and 07: the same job on different kinds of processors.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<title>Same answer every time | OneCore Tech</title>
+<link rel="canonical" href="https://onecoretech.co/same-answer.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23090C12'/%3E%3Crect x='9' y='5' width='14' height='22' rx='2' fill='none' stroke='%2338BDF8' stroke-width='2'/%3E%3Cpath d='M16 8v16' stroke='%23F59E0B' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="assets/P-SITE-LOGO-180-20261229.png">
+<meta property="og:title" content="Same answer every time | OneCore Tech">
+<meta property="og:description" content="Receipts 01, 02 and 07: the same job on different kinds of processors.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://onecoretech.co/same-answer.html">
+<meta property="og:image" content="https://onecoretech.co/assets/P-SITE-LOGO-180-20261229.png">
+<link rel="stylesheet" href="assets/P-SITE-STYLE-20261229.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to main content</a>
+<header>
+<div class="wrap nav">
+<a class="brand" aria-label="OneCore Tech home" href="index.html"><img src="assets/P-SITE-LOGO-128-20261229.png" width="56" height="56" alt=""><span><svg class="runes" viewBox="0 0 820 120" role="img" aria-label="OneCore Tech" fill="none" stroke-width="10" stroke-linejoin="miter"><g stroke="var(--gold)"><path transform="translate(8 10)" d="M30 5L57 50L30 95L3 50Z"/><path transform="translate(86 10)" d="M5 100V0M53 100V0M5 20L53 80"/><path transform="translate(162 10)" d="M6 100V0M4 4L46 22M4 42L38 57M4 96L46 78"/></g><g stroke="#7DD3FC"><path transform="translate(230 10)" d="M48 4L7 50L48 96"/><path transform="translate(302 10)" d="M30 5L57 50L30 95L3 50Z"/><path transform="translate(380 10)" d="M6 100V0M4 3L44 26L9 50L48 100"/><path transform="translate(450 10)" d="M6 100V0M4 4L46 22M4 42L38 57M4 96L46 78"/></g><g stroke="#F3F6FA"><path transform="translate(544 10)" d="M28 100V2M3 28L28 3L53 28"/><path transform="translate(618 10)" d="M6 100V0M4 4L46 22M4 42L38 57M4 96L46 78"/><path transform="translate(686 10)" d="M48 4L7 50L48 96"/><path transform="translate(758 10)" d="M5 100V0M49 100V0M5 36L49 64"/></g></svg> <span class="brand-motto">Precise Infrastructure You Can Build On</span></span></a>
+<nav aria-label="Primary"><ul>
+<li><a href="work.html">The work</a></li>
+<li><a href="evidence.html" aria-current="true">Evidence</a></li>
+<li><a href="landscape.html">Landscape</a></li>
+<li><a href="next.html">What’s next</a></li>
+<li><a href="founder.html">Founder</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul></nav>
+</div>
+</header>
+<main id="main" tabindex="-1">
+<div class="page"><div class="wrap"><p class="crumb"><a href="evidence.html">Evidence</a></p>
+<h1>Same answer every time</h1>
+<p class="lead">The same job, run in different ways or on different kinds of processors.</p>
+<p class="scope">Everything here is software, run on conventional computers or in simulation. No optical hardware has been built, and performance was not measured against commercial GPUs.</p>
+<div class="grid2 receipts">
+<article class="card receipt" id="receipt-01">
+<div class="receipt-top"><span>Receipt 01</span><time datetime="2026-12-27">December 27, 2026</time></div>
+<div class="receipt-body">
+<span class="badge">Measured on hardware</span>
+<h2>Same output on GPU and CPU</h2>
+<p class="metric">4,096 / 4,096</p>
+<p>All 4,096 final output values matched between the GPU path and the CPU-only path. The 6 host programs used no float.</p>
+<dl>
+<div><dt>Where it ran</dt><dd>A Lenovo computer with an Intel Core i3-N305 processor and integrated Intel UHD Graphics.</dd></div>
+<div><dt>Limits</dt><dd>One workload: two GPU runs, two CPU-only runs, and one additional timed pair. No faults were injected. The GPU program itself was not audited for float.</dd></div>
+</dl>
+<details><summary>SHA-256 of the final output</summary><code>00c3a3712910e6322128221b122d7861d81fe2f2020d453c5682acd784325e7d</code></details>
+</div>
+</article>
+<article class="card receipt" id="receipt-02">
+<div class="receipt-top"><span>Receipt 02</span><time datetime="2026-12-27">December 27, 2026</time></div>
+<div class="receipt-body">
+<span class="badge sim">Simulation</span>
+<h2>Same output across processor types</h2>
+<p class="metric">4,096 / 4,096</p>
+<p>All 4,096 final output values matched an independent reference on both x86-64 and emulated ARM64. The 9 programs used no float on either.</p>
+<dl>
+<div><dt>Where it ran</dt><dd>One cloud computer, using its CPU for both runs.</dd></div>
+<div><dt>Limits</dt><dd>The ARM64 run was emulated. Nothing ran on a physical ARM64 device or a GPU.</dd></div>
+</dl>
+<details><summary>SHA-256 of the combined replay</summary><code>c62e6d8cfd59ce2c7b6c7b669b4457f86a5edf0b65cff5e325740ecfc5b652d6</code></details>
+</div>
+</article>
+<article class="card receipt" id="receipt-07">
+<div class="receipt-top"><span>Receipt 07</span><time datetime="2026-12-28">December 28, 2026</time></div>
+<div class="receipt-body">
+<span class="badge sim">Simulation</span>
+<h2>Reference checks passed</h2>
+<p class="metric">503 / 503</p>
+<p>My exact math library passed all 503 independent reference checks and all 44 internal checks, with identical results on two processor types.</p>
+<dl>
+<div><dt>Where it ran</dt><dd>A cloud computer.</dd></div>
+<div><dt>Limits</dt><dd>A prototype library tested on its own. The x86-64 run was native and the ARM64 run was emulated.</dd></div>
+</dl>
+<details><summary>SHA-256 of the receipt</summary><code>030605581c6aa3a0fc00c8d40fd5bbd0bb0d7df22d0d75077136def1bf9a6b60</code></details>
+</div>
+</article>
+</div><nav class="pager" aria-label="Evidence pages"><a href="evidence.html">All evidence</a><a href="catching-faults.html">Next: Catching faults</a></nav></div></div>
+</main>
+<footer><div class="wrap">
+<svg class="ornament" viewBox="0 0 600 36" aria-hidden="true" focusable="false"><g fill="none" stroke="#38BDF8" stroke-width="1"><path d="M0 18H240M360 18H600" opacity=".55"/><path d="M190 18L210 10L230 18L210 26ZM370 18L390 10L410 18L390 26Z" opacity=".7"/><circle cx="300" cy="18" r="15" stroke="#F59E0B"/><path d="M300 2L305 13L316 18L305 23L300 34L295 23L284 18L295 13Z" fill="#F59E0B" stroke="#F59E0B"/><path d="M240 18Q260 0 278 18Q260 36 240 18ZM360 18Q340 0 322 18Q340 36 360 18Z"/></g></svg>
+<div class="footer mt">
+<p class="footer-id"><img src="assets/P-SITE-LOGO-128-20261229.png" width="44" height="44" alt=""><span>© 2026 OneCore Tech · Jose (“Joey”) Rosario</span></p>
+<a href="#top">Back to top</a>
+</div>
+</div></footer>
+</body>
+</html>

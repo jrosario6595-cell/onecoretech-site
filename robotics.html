@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Receipts 05, 06 and 13: controllers and models for a humanoid robot, in simulation.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<title>Robotics | OneCore Tech</title>
+<link rel="canonical" href="https://onecoretech.co/robotics.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23090C12'/%3E%3Crect x='9' y='5' width='14' height='22' rx='2' fill='none' stroke='%2338BDF8' stroke-width='2'/%3E%3Cpath d='M16 8v16' stroke='%23F59E0B' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="assets/P-SITE-LOGO-180-20261229.png">
+<meta property="og:title" content="Robotics | OneCore Tech">
+<meta property="og:description" content="Receipts 05, 06 and 13: controllers and models for a humanoid robot, in simulation.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://onecoretech.co/robotics.html">
+<meta property="og:image" content="https://onecoretech.co/assets/P-SITE-LOGO-180-20261229.png">
+<link rel="stylesheet" href="assets/P-SITE-STYLE-20261229.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to main content</a>
+<header>
+<div class="wrap nav">
+<a class="brand" aria-label="OneCore Tech home" href="index.html"><img src="assets/P-SITE-LOGO-128-20261229.png" width="56" height="56" alt=""><span><svg class="runes" viewBox="0 0 820 120" role="img" aria-label="OneCore Tech" fill="none" stroke-width="10" stroke-linejoin="miter"><g stroke="var(--gold)"><path transform="translate(8 10)" d="M30 5L57 50L30 95L3 50Z"/><path transform="translate(86 10)" d="M5 100V0M53 100V0M5 20L53 80"/><path transform="translate(162 10)" d="M6 100V0M4 4L46 22M4 42L38 57M4 96L46 78"/></g><g stroke="#7DD3FC"><path transform="translate(230 10)" d="M48 4L7 50L48 96"/><path transform="translate(302 10)" d="M30 5L57 50L30 95L3 50Z"/><path transform="translate(380 10)" d="M6 100V0M4 3L44 26L9 50L48 100"/><path transform="translate(450 10)" d="M6 100V0M4 4L46 22M4 42L38 57M4 96L46 78"/></g><g stroke="#F3F6FA"><path transform="translate(544 10)" d="M28 100V2M3 28L28 3L53 28"/><path transform="translate(618 10)" d="M6 100V0M4 4L46 22M4 42L38 57M4 96L46 78"/><path transform="translate(686 10)" d="M48 4L7 50L48 96"/><path transform="translate(758 10)" d="M5 100V0M49 100V0M5 36L49 64"/></g></svg> <span class="brand-motto">Precise Infrastructure You Can Build On</span></span></a>
+<nav aria-label="Primary"><ul>
+<li><a href="work.html">The work</a></li>
+<li><a href="evidence.html" aria-current="true">Evidence</a></li>
+<li><a href="landscape.html">Landscape</a></li>
+<li><a href="next.html">What’s next</a></li>
+<li><a href="founder.html">Founder</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul></nav>
+</div>
+</header>
+<main id="main" tabindex="-1">
+<div class="page"><div class="wrap"><p class="crumb"><a href="evidence.html">Evidence</a></p>
+<h1>Robotics</h1>
+<p class="lead">Controllers and models for a humanoid robot, from the earlier prototypes to the newer controller.</p>
+<p class="scope">Everything here is software, run on conventional computers or in simulation. No optical hardware has been built, and performance was not measured against commercial GPUs.</p>
+<div class="grid2 receipts">
+<article class="card receipt" id="receipt-05">
+<div class="receipt-top"><span>Receipt 05</span><time datetime="2026-12-27">December 27, 2026</time></div>
+<div class="receipt-body">
+<span class="badge sim">Simulation</span>
+<h2>Earlier robot controller</h2>
+<p class="metric">792 / 792</p>
+<p>An earlier controller for a 24-joint humanoid robot contained all 792 injected faults.</p>
+<dl>
+<div><dt>Where it ran</dt><dd>A simulation, under emulation.</dd></div>
+<div><dt>Limits</dt><dd>An earlier prototype whose math can still round, so this shows fault containment rather than exact results. The controller used no float, but its robot model was converted from float values beforehand. It hasn’t run on the physical robot.</dd></div>
+</dl>
+<details><summary>SHA-256 of the receipt</summary><code>4c69fdc230672e9daf6237561514b301321d90f8ebdd94d0d77a9ab1ad003d5d</code></details>
+</div>
+</article>
+<article class="card receipt" id="receipt-06">
+<div class="receipt-top"><span>Receipt 06</span><time datetime="2026-12-28">December 28, 2026</time></div>
+<div class="receipt-body">
+<span class="badge sim">Simulation</span>
+<h2>Earlier humanoid motion</h2>
+<p class="metric">13,110 steps</p>
+<p>A simplified model of a humanoid robot completed 13,110 steps without breaking a joint limit.</p>
+<dl>
+<div><dt>Where it ran</dt><dd>A simulation.</dd></div>
+<div><dt>Limits</dt><dd>An earlier model whose math can still round, so this shows safe motion limits rather than exact results. Some of its motion references were prepared beforehand with float, and in some scenarios the body’s movement was set in advance. Nothing has been validated on the physical robot, and there’s no trained robot policy yet.</dd></div>
+</dl>
+<details><summary>SHA-256 of the receipt</summary><code>b64b98b5e74d0b1be70a62024bfec46201029ce83a543098e7831673e007864a</code></details>
+</div>
+</article>
+<article class="card receipt" id="receipt-13">
+<div class="receipt-top"><span>Receipt 13</span><time datetime="2026-12-28">December 28, 2026</time></div>
+<div class="receipt-body">
+<span class="badge sim">Simulation</span>
+<h2>Newer robot controller</h2>
+<p class="metric">21,846 / 21,846</p>
+<p>A newer controller for a 24-joint humanoid robot matched an independent exact calculation on all 21,846 output values. It issued 5,208 joint commands without breaking a position, speed, or torque limit. In extended tests, it discarded the affected control cycle for all 1,483 injected faults.</p>
+<dl>
+<div><dt>Where it ran</dt><dd>A simulation on an x86-64 processor.</dd></div>
+<div><dt>Limits</dt><dd>Tested only on x86-64. The controller used no float, although its angle calculations approximate the underlying functions. A longer test stopped when its numbers grew too large, so continuous operation isn’t guaranteed. Some messages with unexpected values in unused fields were accepted, though they didn’t change the motion in testing. It hasn’t run on the physical robot.</dd></div>
+</dl>
+<details><summary>SHA-256 of the receipt</summary><code>516a4f465a747a9be9dfcbd10739b83fa7adc0c3d91de01e583412b98a22009a</code></details>
+</div>
+</article>
+</div><nav class="pager" aria-label="Evidence pages"><a href="catching-faults.html">Previous: Catching faults</a><a href="finding-seeing-hearing.html">Next: Finding, seeing, hearing</a></nav></div></div>
+</main>
+<footer><div class="wrap">
+<svg class="ornament" viewBox="0 0 600 36" aria-hidden="true" focusable="false"><g fill="none" stroke="#38BDF8" stroke-width="1"><path d="M0 18H240M360 18H600" opacity=".55"/><path d="M190 18L210 10L230 18L210 26ZM370 18L390 10L410 18L390 26Z" opacity=".7"/><circle cx="300" cy="18" r="15" stroke="#F59E0B"/><path d="M300 2L305 13L316 18L305 23L300 34L295 23L284 18L295 13Z" fill="#F59E0B" stroke="#F59E0B"/><path d="M240 18Q260 0 278 18Q260 36 240 18ZM360 18Q340 0 322 18Q340 36 360 18Z"/></g></svg>
+<div class="footer mt">
+<p class="footer-id"><img src="assets/P-SITE-LOGO-128-20261229.png" width="44" height="44" alt=""><span>© 2026 OneCore Tech · Jose (“Joey”) Rosario</span></p>
+<a href="#top">Back to top</a>
+</div>
+</div></footer>
+</body>
+</html>
